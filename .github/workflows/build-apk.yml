@@ -27,9 +27,12 @@ jobs:
         shell: bash
         run: |
           if [ -f package-lock.json ]; then
-            npm ci --legacy-peer-deps
+            npm ci --legacy-peer-deps || npm install --legacy-peer-deps --no-audit --no-fund
           else
             npm install --legacy-peer-deps --no-audit --no-fund
+          fi
+          if [ ! -d node_modules/react-is ]; then
+            npm install --no-save --legacy-peer-deps react-is@^19.0.0
           fi
 
       - name: Build web app and sync Capacitor Android
