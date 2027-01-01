@@ -1,0 +1,442 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Pillar 0: Default-deny global safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // Reusable Zero-Trust Security Primitives
+    // ------------------------------------------------------------------
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'yadavyogeshyadav331@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || (
+        isVerifiedUser() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function hasActiveWorkspace(userId) {
+      return existsAfter(/databases/$(database)/documents/users/$(userId)) &&
+        getAfter(/databases/$(database)/documents/users/$(userId)).data.ownerId == userId &&
+        getAfter(/databases/$(database)/documents/users/$(userId)).data.status == 'active';
+    }
+
+    function hasExistingWorkspace(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)) &&
+        get(/databases/$(database)/documents/users/$(userId)).data.ownerId == userId;
+    }
+
+    // ------------------------------------------------------------------
+    // Validation Blueprints (No existing() or diff() inside helpers)
+    // ------------------------------------------------------------------
+    function isValidEmail(val) {
+      return val is string &&
+        val.size() >= 3 &&
+        val.size() <= 160 &&
+        val.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$');
+    }
+
+    function isValidUserAccount(data, expectedOwnerId) {
+      return data.keys().hasAll(['ownerId', 'status', 'schemaVersion', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['ownerId', 'status', 'schemaVersion', 'createdAt', 'updatedAt']) &&
+        data.ownerId is string &&
+        data.ownerId == expectedOwnerId &&
+        isValidId(data.ownerId) &&
+        data.status in ['active', 'archived'] &&
+        data.schemaVersion is int &&
+        data.schemaVersion == 1 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidUserPreferences(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'ownerId',
+          'displayName',
+          'email',
+          'language',
+          'theme',
+          'elderMode',
+          'alertSoundMode',
+          'welcomeTourSeen',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId',
+          'displayName',
+          'email',
+          'language',
+          'theme',
+          'fontVoice',
+          'fontScale',
+          'elderMode',
+          'alertSoundMode',
+          'welcomeTourSeen',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.ownerId is string &&
+        data.ownerId == expectedOwnerId &&
+        isValidId(data.ownerId) &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 80 &&
+        isValidEmail(data.email) &&
+        data.language in ['English', 'Hindi', 'Haryanvi'] &&
+        data.theme in ['light', 'dark'] &&
+        (!('fontVoice' in data) || data.fontVoice in ['signature', 'editorial', 'crisp']) &&
+        (!('fontScale' in data) || data.fontScale in ['standard', 'comfortable']) &&
+        data.elderMode is bool &&
+        data.alertSoundMode in ['all', 'urgent_only', 'muted'] &&
+        data.welcomeTourSeen is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidMedicationReminder(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'ownerId',
+          'name',
+          'dosage',
+          'scheduleTime',
+          'frequency',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId',
+          'name',
+          'dosage',
+          'scheduleTime',
+          'frequency',
+          'status',
+          'lastTakenDate',
+          'notes',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.ownerId is string &&
+        data.ownerId == expectedOwnerId &&
+        isValidId(data.ownerId) &&
+        data.name is string &&
+        data.name.size() >= 1 &&
+        data.name.size() <= 120 &&
+        data.dosage is string &&
+        data.dosage.size() >= 1 &&
+        data.dosage.size() <= 60 &&
+        data.scheduleTime is string &&
+        data.scheduleTime.size() == 5 &&
+        data.scheduleTime.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$') &&
+        data.frequency in ['once_daily', 'twice_daily', 'thrice_daily', 'weekly', 'as_needed'] &&
+        data.status in ['active', 'paused', 'completed'] &&
+        (!('lastTakenDate' in data) || (
+          data.lastTakenDate is string &&
+          data.lastTakenDate.size() == 10 &&
+          data.lastTakenDate.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        )) &&
+        (!('notes' in data) || (data.notes is string && data.notes.size() <= 240)) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidWellnessGoal(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'ownerId',
+          'title',
+          'category',
+          'targetCount',
+          'completedCount',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId',
+          'title',
+          'category',
+          'targetCount',
+          'completedCount',
+          'status',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.ownerId is string &&
+        data.ownerId == expectedOwnerId &&
+        isValidId(data.ownerId) &&
+        data.title is string &&
+        data.title.size() >= 1 &&
+        data.title.size() <= 100 &&
+        data.category in ['hydration', 'walking', 'sleep', 'breathing', 'nutrition', 'checkup'] &&
+        data.targetCount is int &&
+        data.targetCount >= 1 &&
+        data.targetCount <= 10000 &&
+        data.completedCount is int &&
+        data.completedCount >= 0 &&
+        data.completedCount <= 10000 &&
+        data.status in ['active', 'paused', 'completed'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // ------------------------------------------------------------------
+    // 1. Trusted Admin Role Table (Console / Server Managed Only)
+    // ------------------------------------------------------------------
+    match /admins/{adminId} {
+      allow get: if isSignedIn() && isValidId(adminId) && (request.auth.uid == adminId || isAdmin());
+      allow list: if false;
+      allow create, update, delete: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // 2. Startup Connectivity Probe (Single-Doc Read Only)
+    // ------------------------------------------------------------------
+    match /test/{testId} {
+      allow get: if isValidId(testId) && testId == 'connection';
+      allow list, create, update, delete: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // 3. Master User Cloud Workspace (No PII Stored Here)
+    // ------------------------------------------------------------------
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if false;
+
+      allow create: if isVerifiedOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserAccount(incoming(), request.auth.uid) &&
+        incoming().status == 'active' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser() &&
+        isValidId(userId) &&
+        isValidUserAccount(incoming(), existing().ownerId) &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          (
+            isOwner(userId) &&
+            existing().status != 'archived' &&
+            incoming().status == 'archived' &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          ) || isAdmin()
+        );
+
+      allow delete: if isAdmin() && isValidId(userId);
+
+      // ----------------------------------------------------------------
+      // 3a. PII-Isolated Private Preferences Subcollection
+      // ----------------------------------------------------------------
+      match /private/{docId} {
+        allow get: if isSignedIn() &&
+          isValidId(userId) &&
+          isValidId(docId) &&
+          (isOwner(userId) || isAdmin());
+
+        allow list: if false;
+
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          docId == 'preferences' &&
+          isValidUserPreferences(incoming(), request.auth.uid) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          hasActiveWorkspace(userId);
+
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(docId) &&
+          docId == 'preferences' &&
+          isValidUserPreferences(incoming(), existing().ownerId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time && (
+            (
+              isOwner(userId) &&
+              hasActiveWorkspace(userId) &&
+              (
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'language',
+                  'theme',
+                  'fontVoice',
+                  'fontScale',
+                  'elderMode',
+                  'alertSoundMode',
+                  'welcomeTourSeen',
+                  'updatedAt'
+                ]) ||
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'displayName',
+                  'email',
+                  'updatedAt'
+                ])
+              )
+            ) || isAdmin()
+          );
+
+        allow delete: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(docId) &&
+          ((isOwner(userId) && hasExistingWorkspace(userId)) || isAdmin());
+      }
+
+      // ----------------------------------------------------------------
+      // 3b. Cloud-Synced Medication Reminders Subcollection
+      // ----------------------------------------------------------------
+      match /medicationReminders/{reminderId} {
+        allow get: if isSignedIn() &&
+          isValidId(userId) &&
+          isValidId(reminderId) &&
+          ((isOwner(userId) && existing().ownerId == request.auth.uid) || isAdmin());
+
+        allow list: if isSignedIn() &&
+          ((request.auth.uid == userId && existing().ownerId == request.auth.uid) || isAdmin());
+
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(reminderId) &&
+          isValidMedicationReminder(incoming(), request.auth.uid) &&
+          incoming().status == 'active' &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          hasActiveWorkspace(userId);
+
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(reminderId) &&
+          isValidMedicationReminder(incoming(), existing().ownerId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time && (
+            (
+              isOwner(userId) &&
+              existing().status != 'completed' &&
+              hasActiveWorkspace(userId) &&
+              (
+                // Action: Log a dose taken today
+                incoming().diff(existing()).affectedKeys().hasOnly(['lastTakenDate', 'updatedAt']) ||
+                // Action: Edit reminder details
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'name',
+                  'dosage',
+                  'scheduleTime',
+                  'frequency',
+                  'notes',
+                  'updatedAt'
+                ]) ||
+                // Action: Transition reminder lifecycle status
+                (
+                  incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']) &&
+                  incoming().status in ['active', 'paused', 'completed']
+                )
+              )
+            ) || isAdmin()
+          );
+
+        allow delete: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(reminderId) &&
+          ((isOwner(userId) && existing().ownerId == request.auth.uid) || isAdmin());
+      }
+
+      // ----------------------------------------------------------------
+      // 3c. Cloud-Synced Wellness Goals Subcollection
+      // ----------------------------------------------------------------
+      match /wellnessGoals/{goalId} {
+        allow get: if isSignedIn() &&
+          isValidId(userId) &&
+          isValidId(goalId) &&
+          ((isOwner(userId) && existing().ownerId == request.auth.uid) || isAdmin());
+
+        allow list: if isSignedIn() &&
+          ((request.auth.uid == userId && existing().ownerId == request.auth.uid) || isAdmin());
+
+        allow create: if isVerifiedOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(goalId) &&
+          isValidWellnessGoal(incoming(), request.auth.uid) &&
+          incoming().status == 'active' &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          hasActiveWorkspace(userId);
+
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(goalId) &&
+          isValidWellnessGoal(incoming(), existing().ownerId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time && (
+            (
+              isOwner(userId) &&
+              existing().status != 'completed' &&
+              hasActiveWorkspace(userId) &&
+              (
+                // Action: Log progress increment/adjustment
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'completedCount',
+                  'status',
+                  'updatedAt'
+                ]) ||
+                // Action: Update goal definition
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'title',
+                  'category',
+                  'targetCount',
+                  'updatedAt'
+                ]) ||
+                // Action: Pause or complete goal
+                (
+                  incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']) &&
+                  incoming().status in ['active', 'paused', 'completed']
+                )
+              )
+            ) || isAdmin()
+          );
+
+        allow delete: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(goalId) &&
+          ((isOwner(userId) && existing().ownerId == request.auth.uid) || isAdmin());
+      }
+    }
+  }
+}

@@ -1,0 +1,1018 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "../src";
+@custom-variant dark (&:where(.dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-display: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-editorial: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+    --font-body: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --grow-life-heading-tracking: -0.022em;
+    --grow-life-body-leading: 1.6;
+    --grow-life-canvas: #F5F8F6;
+    --grow-life-surface: #FFFFFF;
+    --grow-life-surface-muted: #ECF2EE;
+    --grow-life-border: #D5E2DA;
+    --grow-life-brand: #059669;
+    --grow-life-bright-mint: #10B981;
+    --grow-life-bright-sky: #0EA5E9;
+    --grow-life-bright-amber: #F59E0B;
+    --grow-life-bright-coral: #F43F5E;
+    --grow-life-bright-indigo: #6366F1;
+    --grow-life-bright-violet: #8B5CF6;
+  }
+
+  html[data-font-voice='editorial'] {
+    --font-display: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+    --grow-life-heading-tracking: -0.016em;
+  }
+
+  html[data-font-voice='editorial'] h1,
+  html[data-font-voice='editorial'] h2,
+  html[data-font-voice='editorial'] .font-display {
+    font-variation-settings: 'SOFT' 55, 'WONK' 1;
+  }
+
+  html[data-font-voice='crisp'] {
+    --font-display: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --grow-life-heading-tracking: -0.028em;
+    --grow-life-body-leading: 1.54;
+  }
+
+  html[data-font-scale='comfortable']:not(.grow-life-senior-mode) {
+    font-size: 106.25%;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --grow-life-canvas: #070B12;
+    --grow-life-surface: #0D1523;
+    --grow-life-surface-muted: #162033;
+    --grow-life-border: #1E2C3E;
+  }
+
+  html, body {
+    overflow-x: clip;
+    max-width: 100%;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-kerning: normal;
+  }
+
+  button, a, [role="button"], [role="tab"], [role="switch"] {
+    touch-action: manipulation;
+  }
+
+  body {
+    font-family: var(--font-body);
+    line-height: var(--grow-life-body-leading);
+    font-optical-sizing: auto;
+    background-color: var(--grow-life-canvas);
+    background-image:
+      radial-gradient(960px 420px at 8% -6%, rgba(5, 150, 105, 0.065), transparent 64%),
+      radial-gradient(820px 380px at 94% -4%, rgba(16, 185, 129, 0.045), transparent 62%);
+    color: #0F172A;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .dark body {
+    background-color: var(--grow-life-canvas);
+    background-image:
+      radial-gradient(980px 460px at 10% -8%, rgba(16, 185, 129, 0.10), transparent 64%),
+      radial-gradient(860px 400px at 92% -6%, rgba(20, 184, 166, 0.065), transparent 62%);
+    color: #F1F5F9;
+    letter-spacing: 0.008em;
+  }
+
+  ::selection {
+    background-color: #D1FAE5;
+    color: #0F172A;
+  }
+
+  .dark ::selection {
+    background-color: #065F46;
+    color: #F1F5F9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: var(--grow-life-heading-tracking);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+    font-variation-settings: 'SOFT' 50, 'WONK' 1;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Eye-catching subtle multi-tone text shimmer for personalized greetings & highlights */
+@keyframes grow-life-text-sheen {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.grow-life-text-beauty {
+  background-image: linear-gradient(
+    115deg,
+    #047857 0%,
+    #0d9488 28%,
+    #059669 52%,
+    #d97706 78%,
+    #047857 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: grow-life-text-sheen 9s ease-in-out infinite;
+}
+
+.dark .grow-life-text-beauty {
+  background-image: linear-gradient(
+    115deg,
+    #6ee7b7 0%,
+    #5eead4 28%,
+    #34d399 52%,
+    #fcd34d 78%,
+    #6ee7b7 100%
+  );
+}
+
+.grow-life-insta-ring {
+  background: conic-gradient(
+    from 210deg at 50% 50%,
+    #f59e0b 0deg,
+    #f43f5e 110deg,
+    #ec4899 205deg,
+    #10b981 300deg,
+    #f59e0b 360deg
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top, 0px), var(--grow-life-safe-top, 0px));
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--grow-life-safe-bottom, 0px));
+}
+
+.pl-safe {
+  padding-left: max(env(safe-area-inset-left, 0px), var(--grow-life-safe-left, 0px));
+}
+
+.pr-safe {
+  padding-right: max(env(safe-area-inset-right, 0px), var(--grow-life-safe-right, 0px));
+}
+
+/* Smooth GPU-composited card elevation & touch press feedback for mobile APK feel */
+.grow-life-card-lift:not([data-motion-depth='true']) {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms ease;
+}
+
+@media (hover: hover) {
+  .grow-life-card-lift:not([data-motion-depth='true']) {
+    transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms ease;
+  }
+  .grow-life-card-lift:not([data-motion-depth='true']):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -12px rgba(4, 120, 87, 0.14), 0 4px 10px -6px rgba(15, 23, 42, 0.08);
+  }
+  .dark .grow-life-card-lift:not([data-motion-depth='true']):hover {
+    box-shadow: 0 14px 28px -12px rgba(16, 185, 129, 0.18), 0 4px 12px -6px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.grow-life-press {
+  transition: transform 130ms cubic-bezier(0.16, 1, 0.3, 1), filter 130ms ease;
+}
+
+.grow-life-press:active {
+  transform: scale(0.97);
+}
+
+/* Native Android-style soft radial tap ripple (GPU-only transform + opacity) */
+.grow-life-ripple {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.grow-life-tap-ripple {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  transform: scale(0);
+  opacity: 0.34;
+  z-index: 0;
+  animation: grow-life-ripple-expand 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.grow-life-tap-ripple--emerald {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.42) 0%, rgba(16, 185, 129, 0.14) 58%, transparent 72%);
+}
+
+.grow-life-tap-ripple--amber {
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.40) 0%, rgba(245, 158, 11, 0.12) 58%, transparent 72%);
+}
+
+.grow-life-tap-ripple--neutral {
+  background: radial-gradient(circle, rgba(15, 23, 42, 0.20) 0%, rgba(15, 23, 42, 0.06) 58%, transparent 72%);
+}
+
+.dark .grow-life-tap-ripple--neutral {
+  background: radial-gradient(circle, rgba(248, 250, 252, 0.22) 0%, rgba(248, 250, 252, 0.06) 58%, transparent 72%);
+}
+
+@keyframes grow-life-ripple-expand {
+  0% {
+    transform: scale(0);
+    opacity: 0.42;
+  }
+  100% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+}
+
+/* Frosted botanical chrome — crisp zero-lag solid-translucent on APK/mobile, subtle blur on desktop */
+.grow-life-glass-chrome {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+.dark .grow-life-glass-chrome {
+  background-color: rgba(9, 14, 24, 0.96);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .grow-life-glass-chrome {
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  }
+  .dark .grow-life-glass-chrome {
+    background-color: rgba(9, 14, 24, 0.88);
+  }
+}
+
+/* Crisp 2026 Bento surface elevation for touch cards */
+.grow-life-bento-card {
+  background-color: var(--grow-life-surface);
+  border-color: var(--grow-life-border);
+  box-shadow:
+    0 10px 28px -16px rgba(6, 78, 59, 0.12),
+    0 2px 6px -2px rgba(15, 23, 42, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.dark .grow-life-bento-card {
+  box-shadow:
+    0 12px 28px -14px rgba(0, 0, 0, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Fresh Care Service visual effects: smooth depth reveal + diagonal gloss sheen (compositor-only) */
+.grow-life-service-card {
+  will-change: transform;
+  transition:
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease;
+}
+
+.grow-life-service-card:not([data-motion-depth='true']) {
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease;
+}
+
+.grow-life-service-card:not([data-motion-depth='true']):active {
+  transform: scale(0.972);
+}
+
+.grow-life-service-card:active {
+  box-shadow:
+    0 6px 16px -8px rgba(4, 120, 87, 0.18),
+    0 2px 6px -2px rgba(15, 23, 42, 0.08);
+}
+
+.dark .grow-life-service-card:active {
+  box-shadow:
+    0 8px 18px -8px rgba(16, 185, 129, 0.22),
+    0 2px 8px -2px rgba(0, 0, 0, 0.45);
+}
+
+@media (hover: hover) {
+  .grow-life-service-card:not([data-motion-depth='true']):hover {
+    transform: translateY(-5px) scale(1.02);
+  }
+  .grow-life-service-card:hover {
+    border-color: rgba(5, 150, 105, 0.5);
+    box-shadow:
+      0 24px 44px -18px rgba(4, 120, 87, 0.24),
+      0 10px 20px -10px rgba(15, 23, 42, 0.12),
+      0 0 0 1px rgba(16, 185, 129, 0.14);
+  }
+  .dark .grow-life-service-card:hover {
+    border-color: rgba(52, 211, 153, 0.48);
+    box-shadow:
+      0 24px 46px -16px rgba(16, 185, 129, 0.26),
+      0 10px 22px -10px rgba(0, 0, 0, 0.58),
+      0 0 0 1px rgba(52, 211, 153, 0.16);
+  }
+}
+
+.grow-life-media-zoom {
+  transition:
+    transform 460ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 360ms ease;
+}
+
+@media (hover: hover) {
+  .group:hover .grow-life-media-zoom,
+  .group:focus-visible .grow-life-media-zoom {
+    transform: scale(1.07);
+    filter: saturate(1.1) contrast(1.03);
+  }
+}
+
+.grow-life-media-sheen {
+  position: absolute;
+  inset: -15%;
+  width: 48%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0.04) 75%,
+    transparent 100%
+  );
+  transform: translateX(-165%) skewX(-20deg);
+  transition: transform 680ms cubic-bezier(0.16, 1, 0.3, 1), opacity 220ms ease;
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  .group:hover .grow-life-media-sheen,
+  .group:focus-visible .grow-life-media-sheen {
+    opacity: 1;
+    transform: translateX(310%) skewX(-20deg);
+  }
+}
+
+/* Auto-rotating Fresh Banner effects (compositor-only, 60fps mobile & APK safe) */
+@keyframes grow-life-banner-kenburns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(-1%, -0.5%, 0);
+  }
+}
+
+.grow-life-banner-kenburns {
+  animation: grow-life-banner-kenburns 6.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes grow-life-banner-progress {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.grow-life-banner-progress {
+  transform-origin: left center;
+  animation: grow-life-banner-progress var(--banner-duration, 5500ms) linear forwards;
+}
+
+.grow-life-banner-progress-paused {
+  animation-play-state: paused;
+}
+
+@keyframes grow-life-banner-glint {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateX(280%) skewX(-22deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(280%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.grow-life-banner-glint {
+  position: absolute;
+  inset: -20%;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.06) 30%,
+    rgba(255, 255, 255, 0.22) 50%,
+    rgba(255, 255, 255, 0.06) 70%,
+    transparent 100%
+  );
+  animation: grow-life-banner-glint 6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes grow-life-banner-aurora {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.06) translate3d(1.5%, -1%, 0);
+  }
+}
+
+.grow-life-banner-aurora {
+  animation: grow-life-banner-aurora 5.4s ease-in-out infinite;
+}
+
+@keyframes grow-life-banner-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+.grow-life-banner-float {
+  animation: grow-life-banner-float 6.2s ease-in-out infinite;
+}
+
+.grow-life-banner-float:hover,
+.grow-life-banner-float:focus-within {
+  animation-play-state: paused;
+}
+
+/* Directional compositor-only shimmer for custom skeleton loaders */
+@keyframes grow-life-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Smooth GPU-composited telemetry pulse animations for live clinician ETA tracking */
+@keyframes grow-life-eta-ripple {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(2.05);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+@keyframes grow-life-eta-halo {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.34;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 0.78;
+  }
+}
+
+@keyframes grow-life-eta-route-flow {
+  0% {
+    transform: translateX(-120%);
+    opacity: 0.2;
+  }
+  30% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateX(320%);
+    opacity: 0.2;
+  }
+}
+
+.grow-life-eta-ripple {
+  animation: grow-life-eta-ripple 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.grow-life-eta-ripple-delayed {
+  animation: grow-life-eta-ripple 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.2s infinite;
+}
+
+.grow-life-eta-halo {
+  animation: grow-life-eta-halo 2.8s ease-in-out infinite;
+}
+
+@keyframes grow-life-live-card-glow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.015);
+  }
+}
+
+.grow-life-eta-route-flow {
+  animation: grow-life-eta-route-flow 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.grow-life-live-card-glow {
+  animation: grow-life-live-card-glow 3.6s ease-in-out infinite;
+}
+
+@keyframes grow-life-beacon-breathe {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+.grow-life-beacon-breathe {
+  animation: grow-life-beacon-breathe 2.2s ease-in-out infinite;
+}
+
+.grow-life-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #e2ece6;
+}
+
+.dark .grow-life-skeleton {
+  background-color: #1e293b;
+}
+
+.grow-life-skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.72) 48%,
+    rgba(248, 250, 252, 0.85) 54%,
+    transparent 100%
+  );
+  animation: grow-life-shimmer 1.55s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+
+.dark .grow-life-skeleton::after {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(148, 163, 184, 0.14) 48%,
+    rgba(226, 232, 240, 0.18) 54%,
+    transparent 100%
+  );
+}
+
+/* Smooth GPU-composited tab, drawer, and overlay entrances */
+@keyframes grow-life-tab-in {
+  0% {
+    opacity: 0.01;
+    transform: translate3d(0, 8px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes grow-life-drawer-in {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes grow-life-fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes grow-life-sheet-in {
+  0% {
+    opacity: 0.01;
+    transform: translate3d(0, 28px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.grow-life-tab-enter {
+  animation: grow-life-tab-in 230ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.grow-life-drawer-enter {
+  animation: grow-life-drawer-in 210ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.grow-life-backdrop-enter {
+  animation: grow-life-fade-in 160ms ease-out;
+}
+
+.grow-life-sheet-enter {
+  animation: grow-life-sheet-in 210ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Skip layout/paint for off-screen below-the-fold sections until scrolled near */
+.grow-life-below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 72px;
+}
+
+.grow-life-below-fold-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 84px;
+}
+
+/* Hide scrollbars cleanly on horizontal chip rails while retaining buttery touch scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+/* Easy Elder Mode: larger typography, 48px+ touch targets, high-contrast interactive controls */
+html.grow-life-senior-mode {
+  font-size: 118.75%;
+}
+
+html.grow-life-senior-mode button,
+html.grow-life-senior-mode [role="button"],
+html.grow-life-senior-mode input,
+html.grow-life-senior-mode select {
+  min-height: 48px;
+}
+
+html.grow-life-senior-mode main button:not(:disabled) {
+  font-weight: 700;
+  border-width: 1.5px;
+}
+
+html.grow-life-senior-mode .text-slate-500,
+html.grow-life-senior-mode .text-slate-600 {
+  color: #1e293b;
+}
+
+html.grow-life-senior-mode.dark .text-slate-400,
+html.grow-life-senior-mode.dark .text-slate-300 {
+  color: #f1f5f9;
+}
+
+/* Incoming Emergency Ambulance Dispatch Siren Flash (compositor-only opacity + transform) */
+@keyframes grow-life-siren-flash {
+  0%, 100% {
+    opacity: 0.16;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+@keyframes grow-life-siren-beacon-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.62);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.68);
+    opacity: 0;
+  }
+}
+
+.grow-life-siren-banner-flash {
+  animation: grow-life-siren-flash 1.05s ease-in-out infinite;
+}
+
+.grow-life-siren-beacon-ring {
+  animation: grow-life-siren-beacon-ring 1.15s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Precision Optical Backlit System — Unified rim lighting, directional underglow & user modes */
+:root {
+  --grow-life-backlit-rgb: 5, 150, 105;
+  --grow-life-backlit-emerald-rgb: 5, 150, 105;
+  --grow-life-backlit-sky-rgb: 2, 132, 199;
+  --grow-life-backlit-amber-rgb: 217, 119, 6;
+  --grow-life-backlit-indigo-rgb: 79, 70, 229;
+  --grow-life-backlit-rose-rgb: 225, 29, 72;
+
+  /* Active backlit scaling tokens (default: refined) */
+  --gl-bl-rim-alpha: 0.24;
+  --gl-bl-glow-alpha: 0.14;
+  --gl-bl-drop-alpha: 0.11;
+  --gl-bl-glow-blur: 10px;
+  --gl-bl-glow-spread: -3px;
+  --gl-bl-specular: rgba(255, 255, 255, 0.42);
+  --gl-bl-edge-bar-alpha: 0.72;
+}
+
+.dark {
+  --grow-life-backlit-rgb: 52, 211, 153;
+  --grow-life-backlit-emerald-rgb: 52, 211, 153;
+  --grow-life-backlit-sky-rgb: 56, 189, 248;
+  --grow-life-backlit-amber-rgb: 251, 191, 36;
+  --grow-life-backlit-indigo-rgb: 129, 140, 248;
+  --grow-life-backlit-rose-rgb: 251, 113, 133;
+
+  --gl-bl-rim-alpha: 0.34;
+  --gl-bl-glow-alpha: 0.22;
+  --gl-bl-drop-alpha: 0.32;
+  --gl-bl-glow-blur: 12px;
+  --gl-bl-glow-spread: -3px;
+  --gl-bl-specular: rgba(255, 255, 255, 0.18);
+  --gl-bl-edge-bar-alpha: 0.85;
+}
+
+/* User-selectable Ambient mode: richer soft downward LED wash without muddy rainbow blur */
+html[data-backlight='ambient'] {
+  --gl-bl-rim-alpha: 0.36;
+  --gl-bl-glow-alpha: 0.28;
+  --gl-bl-drop-alpha: 0.18;
+  --gl-bl-glow-blur: 18px;
+  --gl-bl-glow-spread: -2px;
+  --gl-bl-edge-bar-alpha: 0.9;
+}
+
+html.dark[data-backlight='ambient'] {
+  --gl-bl-rim-alpha: 0.46;
+  --gl-bl-glow-alpha: 0.38;
+  --gl-bl-drop-alpha: 0.42;
+  --gl-bl-glow-blur: 22px;
+  --gl-bl-glow-spread: -2px;
+  --gl-bl-edge-bar-alpha: 1;
+}
+
+/* User-selectable Minimal / Off mode: crisp flat hairline elevation only */
+html[data-backlight='off'] {
+  --gl-bl-rim-alpha: 0.18;
+  --gl-bl-glow-alpha: 0;
+  --gl-bl-drop-alpha: 0.06;
+  --gl-bl-glow-blur: 0px;
+  --gl-bl-glow-spread: 0px;
+  --gl-bl-specular: rgba(255, 255, 255, 0.18);
+  --gl-bl-edge-bar-alpha: 0.55;
+}
+
+html.dark[data-backlight='off'] {
+  --gl-bl-rim-alpha: 0.22;
+  --gl-bl-glow-alpha: 0;
+  --gl-bl-drop-alpha: 0.2;
+  --gl-bl-specular: rgba(255, 255, 255, 0.08);
+}
+
+/* Semantic accent channel binding */
+.grow-life-backlit-sky {
+  --gl-bl-rgb: var(--grow-life-backlit-sky-rgb);
+}
+.grow-life-backlit-amber {
+  --gl-bl-rgb: var(--grow-life-backlit-amber-rgb);
+}
+.grow-life-backlit-indigo {
+  --gl-bl-rgb: var(--grow-life-backlit-indigo-rgb);
+}
+.grow-life-backlit-rose {
+  --gl-bl-rgb: var(--grow-life-backlit-rose-rgb);
+}
+
+[role="switch"],
+button[aria-pressed],
+[role="button"][aria-pressed],
+[role="tab"],
+nav button[aria-current="page"],
+nav a[aria-current="page"],
+input[type="checkbox"],
+input[type="radio"] {
+  transition:
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease,
+    transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Recessed optical track for OFF switches */
+[role="switch"][aria-checked="false"] {
+  box-shadow:
+    inset 0 1px 2px rgba(15, 23, 42, 0.09),
+    0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.dark [role="switch"][aria-checked="false"] {
+  box-shadow:
+    inset 0 1px 3px rgba(0, 0, 0, 0.42),
+    0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Harmonized precision rim + downward light spill for ON switches */
+[role="switch"][aria-checked="true"] {
+  box-shadow:
+    0 0 0 1px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-emerald-rgb)), var(--gl-bl-rim-alpha)),
+    0 4px var(--gl-bl-glow-blur) var(--gl-bl-glow-spread) rgba(var(--gl-bl-rgb, var(--grow-life-backlit-emerald-rgb)), var(--gl-bl-glow-alpha)),
+    0 2px 5px -2px rgba(15, 23, 42, var(--gl-bl-drop-alpha)),
+    inset 0 1px 0 var(--gl-bl-specular);
+}
+
+/* Crisp directional backlight for active pressed toggles & segmented buttons */
+button[aria-pressed="true"],
+[role="button"][aria-pressed="true"] {
+  box-shadow:
+    0 0 0 1px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), var(--gl-bl-rim-alpha)),
+    0 3px var(--gl-bl-glow-blur) var(--gl-bl-glow-spread) rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), var(--gl-bl-glow-alpha)),
+    0 2px 5px -3px rgba(15, 23, 42, var(--gl-bl-drop-alpha)),
+    inset 0 1px 0 var(--gl-bl-specular);
+}
+
+/* Clean hairline edge-bar + frosted top bevel for active tabs */
+[role="tab"][aria-selected="true"] {
+  box-shadow:
+    0 0 0 1px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), calc(var(--gl-bl-rim-alpha) * 0.85)),
+    0 4px var(--gl-bl-glow-blur) var(--gl-bl-glow-spread) rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), calc(var(--gl-bl-glow-alpha) * 0.85)),
+    inset 0 -2px 0 rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), var(--gl-bl-edge-bar-alpha)),
+    inset 0 1px 0 var(--gl-bl-specular);
+}
+
+/* Subtle bottom LED bar + whisper rim for active navigation items (sliding bottom nav renders its own animated pill) */
+nav button[aria-current="page"]:not([data-sliding-nav="true"]),
+nav a[aria-current="page"] {
+  box-shadow:
+    0 0 0 1px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-emerald-rgb)), calc(var(--gl-bl-rim-alpha) * 0.78)),
+    0 4px var(--gl-bl-glow-blur) var(--gl-bl-glow-spread) rgba(var(--gl-bl-rgb, var(--grow-life-backlit-emerald-rgb)), calc(var(--gl-bl-glow-alpha) * 0.85)),
+    inset 0 -2px 0 rgba(var(--gl-bl-rgb, var(--grow-life-backlit-emerald-rgb)), var(--gl-bl-edge-bar-alpha)),
+    inset 0 1px 0 var(--gl-bl-specular);
+}
+
+/* Subtle precision ring for checked checkboxes and radios */
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  box-shadow:
+    0 0 0 1.5px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), calc(var(--gl-bl-rim-alpha) * 1.1)),
+    0 2px 6px -2px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), var(--gl-bl-glow-alpha));
+}
+
+/* Crisp WCAG-visible keyboard focus ring across every backlit mode (including Off) */
+[role="switch"]:focus-visible,
+button[aria-pressed]:focus-visible,
+[role="tab"]:focus-visible,
+nav button[aria-current="page"]:focus-visible,
+nav a[aria-current="page"]:focus-visible,
+input[type="checkbox"]:focus-visible,
+input[type="radio"]:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px var(--grow-life-surface),
+    0 0 0 4px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), 0.72),
+    0 4px 12px -4px rgba(var(--gl-bl-rgb, var(--grow-life-backlit-rgb)), 0.3);
+}
+
+/* Smooth native Android APK mode: eliminate WebView backdrop-blur readbacks & continuous decorative repaints */
+html[data-native-apk='true'] .grow-life-text-beauty,
+html[data-native-apk='true'] .grow-life-banner-kenburns,
+html[data-native-apk='true'] .grow-life-banner-glint,
+html[data-native-apk='true'] .grow-life-banner-aurora,
+html[data-native-apk='true'] .grow-life-banner-float {
+  animation: none !important;
+  will-change: auto !important;
+}
+
+html[data-native-apk='true'] .grow-life-banner-glint {
+  display: none !important;
+}
+
+html[data-native-apk='true'] .grow-life-glass-chrome,
+html[data-native-apk='true'] [class*="backdrop-blur"] {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .grow-life-text-beauty,
+  .grow-life-banner-glint,
+  .grow-life-banner-float {
+    animation: none !important;
+    will-change: auto !important;
+  }
+  .grow-life-banner-glint {
+    display: none !important;
+  }
+  .grow-life-media-sheen {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grow-life-skeleton::after {
+    animation: none !important;
+    transform: translateX(0);
+    background: none;
+  }
+  .grow-life-eta-ripple,
+  .grow-life-eta-ripple-delayed,
+  .grow-life-eta-halo,
+  .grow-life-eta-route-flow,
+  .grow-life-live-card-glow,
+  .grow-life-beacon-breathe,
+  .grow-life-text-beauty,
+  .grow-life-card-lift,
+  .grow-life-service-card,
+  .grow-life-media-zoom,
+  .grow-life-media-sheen,
+  .grow-life-banner-kenburns,
+  .grow-life-banner-progress,
+  .grow-life-banner-glint,
+  .grow-life-banner-aurora,
+  .grow-life-banner-float,
+  .grow-life-siren-banner-flash,
+  .grow-life-siren-beacon-ring,
+  .grow-life-tab-enter,
+  .grow-life-drawer-enter,
+  .grow-life-backdrop-enter,
+  .grow-life-sheet-enter,
+  .grow-life-tap-ripple {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

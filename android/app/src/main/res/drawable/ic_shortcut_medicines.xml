@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Soft emerald-tinted circular backdrop -->
+    <path
+        android:fillColor="#E7F3EC"
+        android:pathData="M24,2A22,22 0,1 1,2 24A22,22 0,0 1,24 2z" />
+    <!-- Tilted two-tone capsule pill -->
+    <group
+        android:pivotX="24"
+        android:pivotY="24"
+        android:rotation="-42">
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeColor="#047857"
+            android:strokeWidth="2.2"
+            android:pathData="M24,18.2h6.2a5.8,5.8 0,0 1,0 11.6H24z" />
+        <path
+            android:fillColor="#047857"
+            android:strokeColor="#047857"
+            android:strokeWidth="2.2"
+            android:pathData="M17.8,18.2H24v11.6h-6.2a5.8,5.8 0,0 1,0 -11.6z" />
+    </group>
+</vector>

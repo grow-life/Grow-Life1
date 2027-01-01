@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Grow-Life</string>
+    <string name="title_activity_main">Grow-Life</string>
+    <string name="package_name">health.growlife.app</string>
+    <string name="custom_url_scheme">health.growlife.app</string>
+    <string name="shortcut_book_visit_short">Book Visit</string>
+    <string name="shortcut_book_visit_long">Book a Doorstep Visit</string>
+    <string name="shortcut_track_live_short">Track Live</string>
+    <string name="shortcut_track_live_long">Track Specialist Live</string>
+    <string name="shortcut_medicines_short">Medicines</string>
+    <string name="shortcut_medicines_long">Medication Reminders</string>
+</resources>

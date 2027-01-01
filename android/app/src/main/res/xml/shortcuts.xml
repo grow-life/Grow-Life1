@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="book_visit"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_book"
+        android:shortcutShortLabel="@string/shortcut_book_visit_short"
+        android:shortcutLongLabel="@string/shortcut_book_visit_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="health.growlife.app"
+            android:targetClass="health.growlife.app.MainActivity"
+            android:data="health.growlife.app://open?tab=overview&amp;action=book" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="track_live"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_track"
+        android:shortcutShortLabel="@string/shortcut_track_live_short"
+        android:shortcutLongLabel="@string/shortcut_track_live_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="health.growlife.app"
+            android:targetClass="health.growlife.app.MainActivity"
+            android:data="health.growlife.app://open?tab=track" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="medicines"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_medicines"
+        android:shortcutShortLabel="@string/shortcut_medicines_short"
+        android:shortcutLongLabel="@string/shortcut_medicines_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="health.growlife.app"
+            android:targetClass="health.growlife.app.MainActivity"
+            android:data="health.growlife.app://open?tab=medications" />
+    </shortcut>
+</shortcuts>

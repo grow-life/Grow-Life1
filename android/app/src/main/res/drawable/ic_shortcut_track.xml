@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Soft emerald-tinted circular backdrop -->
+    <path
+        android:fillColor="#E7F3EC"
+        android:pathData="M24,2A22,22 0,1 1,2 24A22,22 0,0 1,24 2z" />
+    <!-- Subtle location halo ring -->
+    <path
+        android:fillColor="#BFE0CE"
+        android:pathData="M24,31a8,3.2 0,1 0,0 6.4a8,3.2 0,1 0,0 -6.4z" />
+    <!-- Map pin silhouette -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M24,11.5c-5.2,0 -9.5,4.2 -9.5,9.4c0,6.6 9.5,14.8 9.5,14.8s9.5,-8.2 9.5,-14.8c0,-5.2 -4.3,-9.4 -9.5,-9.4z" />
+    <!-- Inner white dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,17a3.8,3.8 0,1 1,0 7.6a3.8,3.8 0,0 1,0 -7.6z" />
+</vector>

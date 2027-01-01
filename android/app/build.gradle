@@ -1,0 +1,162 @@
+import groovy.json.JsonSlurper
+
+apply plugin: 'com.android.application'
+
+def loadReleaseSigningProps = {
+    def resolved = [
+        storeFilePath: null,
+        storePassword: null,
+        keyAlias: null,
+        keyPassword: null,
+        source: 'none',
+    ]
+
+    def propsFile = rootProject.file('keystore.properties')
+    if (propsFile.exists()) {
+        def props = new Properties()
+        propsFile.withInputStream { stream -> props.load(stream) }
+        def rawStoreFile = props.getProperty('storeFile')?.trim()
+        def rawStorePass = props.getProperty('storePassword')?.trim()
+        def rawKeyAlias = props.getProperty('keyAlias')?.trim()
+        def rawKeyPass = props.getProperty('keyPassword')?.trim()
+        if (rawStoreFile && !rawStoreFile.contains('REPLACE_WITH_')) {
+            def candidate = rootProject.file(rawStoreFile)
+            if (candidate.exists()) {
+                resolved.storeFilePath = candidate.absolutePath
+                resolved.storePassword = rawStorePass && !rawStorePass.contains('REPLACE_WITH_') ? rawStorePass : null
+                resolved.keyAlias = rawKeyAlias ?: 'growlife'
+                resolved.keyPassword = rawKeyPass && !rawKeyPass.contains('REPLACE_WITH_') ? rawKeyPass : resolved.storePassword
+                resolved.source = 'android/keystore.properties'
+            }
+        }
+    }
+
+    // Environment variables take precedence over android/keystore.properties (ideal for CI/CD).
+    def envStorePath = System.getenv("GROWLIFE_KEYSTORE_PATH")?.trim()
+    if (envStorePath) {
+        def candidate = file(envStorePath)
+        if (!candidate.exists()) {
+            candidate = new File(rootProject.projectDir.parentFile, envStorePath)
+        }
+        if (candidate.exists()) {
+            def envStorePass = System.getenv("GROWLIFE_KEYSTORE_PASSWORD")?.trim()
+            def envKeyAlias = System.getenv("GROWLIFE_KEY_ALIAS")?.trim()
+            def envKeyPass = System.getenv("GROWLIFE_KEY_PASSWORD")?.trim()
+            resolved.storeFilePath = candidate.absolutePath
+            resolved.storePassword = envStorePass ?: null
+            resolved.keyAlias = envKeyAlias ?: 'growlife'
+            resolved.keyPassword = envKeyPass ?: (envStorePass ?: null)
+            resolved.source = 'environment variables (GROWLIFE_KEYSTORE_*)'
+        } else {
+            logger.warn("Grow-Life release signing: GROWLIFE_KEYSTORE_PATH does not exist (${envStorePath}).")
+        }
+    }
+
+    return resolved
+}
+
+def releaseSigning = loadReleaseSigningProps()
+def hasCompleteReleaseSigning =
+    releaseSigning.storeFilePath &&
+    releaseSigning.storePassword &&
+    releaseSigning.keyAlias &&
+    releaseSigning.keyPassword
+
+def requireReleaseSigning =
+    (project.findProperty('requireReleaseSigning')?.toString()?.equalsIgnoreCase('true')) ||
+    (System.getenv('REQUIRE_RELEASE_SIGNING')?.equalsIgnoreCase('true'))
+
+if (requireReleaseSigning && !hasCompleteReleaseSigning) {
+    throw new GradleException(
+        "Release signing credentials are required but incomplete. Configure GROWLIFE_KEYSTORE_PATH, " +
+        "GROWLIFE_KEYSTORE_PASSWORD, GROWLIFE_KEY_ALIAS, and GROWLIFE_KEY_PASSWORD (or android/keystore.properties)."
+    )
+}
+
+android {
+    namespace "health.growlife.app"
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "health.growlife.app"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        release {
+            if (hasCompleteReleaseSigning) {
+                storeFile file(releaseSigning.storeFilePath)
+                storePassword releaseSigning.storePassword
+                keyAlias releaseSigning.keyAlias
+                keyPassword releaseSigning.keyPassword
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasCompleteReleaseSigning) {
+                signingConfig signingConfigs.release
+                logger.lifecycle("Grow-Life release signing configured from ${releaseSigning.source}.")
+            } else {
+                logger.lifecycle("Grow-Life release signing not configured — release APK will be unsigned. Copy android/keystore.properties.example to android/keystore.properties or set GROWLIFE_KEYSTORE_* env vars.")
+            }
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+def servicesJSON = file('google-services.json')
+if (servicesJSON.exists()) {
+    try {
+        def rawText = servicesJSON.text
+        def parsed = new JsonSlurper().parseText(rawText)
+        def expectedPackage = android.defaultConfig.applicationId
+        def hasPlaceholder = rawText.contains('REPLACE_WITH_')
+        def clients = parsed?.client instanceof List ? parsed.client : []
+        def packageMatches = clients.any { c ->
+            c?.client_info?.android_client_info?.package_name == expectedPackage
+        }
+
+        if (hasPlaceholder) {
+            logger.warn("google-services.json contains placeholder values (REPLACE_WITH_*). Google Services plugin skipped.")
+        } else if (!packageMatches) {
+            logger.warn("google-services.json does not include package '${expectedPackage}'. Google Services plugin skipped.")
+        } else {
+            apply plugin: 'com.google.gms.google-services'
+            logger.lifecycle("Google Services plugin applied for ${expectedPackage} (project: ${parsed?.project_info?.project_id ?: 'firebase'}).")
+        }
+    } catch (Exception e) {
+        logger.warn("google-services.json could not be parsed (${e.message}). Google Services plugin skipped.")
+    }
+} else {
+    logger.lifecycle("google-services.json not found — native FCM push disabled until Firebase Android config is added (see android/app/google-services.json.example).")
+}

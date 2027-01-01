@@ -1,0 +1,65 @@
+{
+  "packageId": "health.growlife.app",
+  "host": "growlifecare.in",
+  "name": "Grow-Life",
+  "launcherName": "Grow-Life",
+  "display": "standalone",
+  "themeColor": "#047857",
+  "themeColorDark": "#070D14",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#0B131E",
+  "navigationDividerColor": "#D9E5DF",
+  "navigationDividerColorDark": "#1E293B",
+  "backgroundColor": "#F4F7F5",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://growlifecare.in/pwa-512x512.png",
+  "maskableIconUrl": "https://growlifecare.in/pwa-maskable-512x512.png",
+  "monochromeIconUrl": "https://growlifecare.in/pwa-192x192.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android-release.keystore",
+    "alias": "growlife"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Book Home Visit",
+      "shortName": "Book Care",
+      "url": "/?tab=overview",
+      "chosenIconUrl": "https://growlifecare.in/pwa-192x192.png"
+    },
+    {
+      "name": "Track Specialist",
+      "shortName": "Track Live",
+      "url": "/?tab=track",
+      "chosenIconUrl": "https://growlifecare.in/pwa-192x192.png"
+    },
+    {
+      "name": "Medication Tracker",
+      "shortName": "Medicines",
+      "url": "/?tab=medications",
+      "chosenIconUrl": "https://growlifecare.in/pwa-192x192.png"
+    },
+    {
+      "name": "Health Records & Goals",
+      "shortName": "Vault",
+      "url": "/?tab=vault",
+      "chosenIconUrl": "https://growlifecare.in/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://growlifecare.in/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "orientation": "portrait-primary",
+  "isChromeOSOnly": false
+}

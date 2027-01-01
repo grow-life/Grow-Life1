@@ -1,0 +1,6 @@
+{
+  "name": "Grow-Life",
+  "description": "Doorstep healthcare platform for doctor visits, nursing care, physiotherapy, home lab diagnostics, and Panchakarma therapies.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

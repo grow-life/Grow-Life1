@@ -1,0 +1,318 @@
+{
+  "entities": {
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Trusted role record granting administrative privileges in Firestore security rules. Managed outside client SDKs.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the administrator."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "super_admin"],
+          "description": "Trusted administrative role level."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the admin grant was created."
+        }
+      },
+      "required": ["ownerId", "role", "createdAt"]
+    },
+    "UserCloudAccount": {
+      "title": "UserCloudAccount",
+      "description": "Master parent workspace document for a Grow-Life user's cloud sync. Contains no PII.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID owning this cloud workspace."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "archived"],
+          "description": "Lifecycle status of the cloud workspace. 'archived' is terminal for non-admin updates."
+        },
+        "schemaVersion": {
+          "type": "integer",
+          "description": "Schema version integer (must be 1)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": ["ownerId", "status", "schemaVersion", "createdAt", "updatedAt"]
+    },
+    "UserPrivatePreferences": {
+      "title": "UserPrivatePreferences",
+      "description": "PII-isolated private profile and app display preferences synced across web and Android APK.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID owning these preferences."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "User display name from verified Google account."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 160,
+          "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+          "description": "Verified account email stored strictly in the private subcollection."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["English", "Hindi", "Haryanvi"],
+          "description": "Preferred app display language."
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["light", "dark"],
+          "description": "Preferred Grow-Life color theme."
+        },
+        "fontVoice": {
+          "type": "string",
+          "enum": ["signature", "editorial", "crisp"],
+          "description": "Selected typography voice preference."
+        },
+        "fontScale": {
+          "type": "string",
+          "enum": ["standard", "comfortable"],
+          "description": "Selected accessibility font scale."
+        },
+        "elderMode": {
+          "type": "boolean",
+          "description": "Whether simplified high-readability elder care mode is enabled."
+        },
+        "alertSoundMode": {
+          "type": "string",
+          "enum": ["all", "urgent_only", "muted"],
+          "description": "Notification chime preference."
+        },
+        "welcomeTourSeen": {
+          "type": "boolean",
+          "description": "Whether the first-launch welcome tour has been completed."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last preference sync."
+        }
+      },
+      "required": [
+        "ownerId",
+        "displayName",
+        "email",
+        "language",
+        "theme",
+        "elderMode",
+        "alertSoundMode",
+        "welcomeTourSeen",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MedicationReminderRecord": {
+      "title": "MedicationReminderRecord",
+      "description": "Cloud-backed medication reminder record owned by a verified user under their workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID owning this reminder."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Medication name."
+        },
+        "dosage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "Dosage label (e.g. 500 mg, 1 tablet)."
+        },
+        "scheduleTime": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 5,
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+          "description": "24-hour HH:mm schedule time."
+        },
+        "frequency": {
+          "type": "string",
+          "enum": ["once_daily", "twice_daily", "thrice_daily", "weekly", "as_needed"],
+          "description": "Reminder recurrence frequency."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "paused", "completed"],
+          "description": "Lifecycle status. 'completed' is terminal for non-admin updates."
+        },
+        "lastTakenDate": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Optional YYYY-MM-DD date when the last dose was logged."
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Optional short note (e.g. after breakfast)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "dosage",
+        "scheduleTime",
+        "frequency",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WellnessGoalRecord": {
+      "title": "WellnessGoalRecord",
+      "description": "Cloud-backed personal wellness goal owned by a verified user under their workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID owning this wellness goal."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Short wellness goal title."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["hydration", "walking", "sleep", "breathing", "nutrition", "checkup"],
+          "description": "Wellness goal category."
+        },
+        "targetCount": {
+          "type": "integer",
+          "description": "Positive target count (1 to 10000)."
+        },
+        "completedCount": {
+          "type": "integer",
+          "description": "Completed progress count (0 to 10000)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "paused", "completed"],
+          "description": "Goal status. 'completed' is terminal for non-admin updates."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "category",
+        "targetCount",
+        "completedCount",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ConnectionProbe": {
+      "title": "ConnectionProbe",
+      "description": "Read-only connectivity probe document checked once on startup by testConnection().",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["ok"],
+          "description": "Connectivity status value."
+        }
+      },
+      "required": ["status"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Trusted admin role lookup records. Client writes are forbidden."
+    },
+    "/test/{testId}": {
+      "schema": { "$ref": "#/entities/ConnectionProbe" },
+      "description": "Startup Firestore connectivity probe document (read-only single-doc get on 'connection')."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserCloudAccount" },
+      "description": "Master parent workspace document per Firebase Auth UID. Holds no PII and acts as the Master Gate for subcollections."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivatePreferences" },
+      "description": "Owner-only PII-isolated preferences and display metadata synced across web and APK."
+    },
+    "/users/{userId}/medicationReminders/{reminderId}": {
+      "schema": { "$ref": "#/entities/MedicationReminderRecord" },
+      "description": "Cloud-synced medication reminders scoped strictly to the owning verified user."
+    },
+    "/users/{userId}/wellnessGoals/{goalId}": {
+      "schema": { "$ref": "#/entities/WellnessGoalRecord" },
+      "description": "Cloud-synced wellness goals scoped strictly to the owning verified user."
+    }
+  }
+}

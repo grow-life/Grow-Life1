@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp rounded medical cross scaled inside Android 66dp adaptive-icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,33.5h11a2.5,2.5 0,0 1,2.5 2.5v12.5h12.5a2.5,2.5 0,0 1,2.5 2.5v11a2.5,2.5 0,0 1,-2.5 2.5h-12.5v12.5a2.5,2.5 0,0 1,-2.5 2.5h-11a2.5,2.5 0,0 1,-2.5 -2.5v-12.5h-12.5a2.5,2.5 0,0 1,-2.5 -2.5v-11a2.5,2.5 0,0 1,2.5 -2.5h12.5v-12.5a2.5,2.5 0,0 1,2.5 -2.5z" />
+    <!-- Signature Grow-Life warm amber sun dot -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M71.5,31.5a4.6,4.6 0,1 0,0 9.2a4.6,4.6 0,1 0,0 -9.2z" />
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M71.5,33.6a2.5,2.5 0,1 0,0 5a2.5,2.5 0,1 0,0 -5z" />
+</vector>

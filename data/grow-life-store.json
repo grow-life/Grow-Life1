@@ -1,0 +1,4628 @@
+{
+  "users": [
+    {
+      "id": "user-patient-1",
+      "growLifeUserId": "GRW-PT-1001",
+      "phone": "+919876543210",
+      "name": "Aarav Sharma",
+      "role": "patient",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "coords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "favoriteStaffIds": [
+        "staff-doc-1",
+        "staff-physio-1"
+      ],
+      "favoritePatientIds": [],
+      "familyMembers": [
+        {
+          "id": "fam-parent-1",
+          "name": "Kamala Sharma",
+          "relationship": "parent",
+          "ageYears": 68,
+          "bloodGroup": "O+",
+          "chronicNotes": "Hypertension & mild knee osteoarthritis",
+          "createdAt": "2026-11-10T09:00:00.000Z"
+        },
+        {
+          "id": "fam-child-1",
+          "name": "Rohan Sharma",
+          "relationship": "child",
+          "ageYears": 8,
+          "bloodGroup": "B+",
+          "chronicNotes": "Seasonal allergic rhinitis",
+          "createdAt": "2026-11-12T10:30:00.000Z"
+        }
+      ],
+      "policyConsent": {
+        "version": "2026.1-NMC-NCISM-DPDP",
+        "acceptedAt": "2026-11-20T09:00:00.000Z",
+        "role": "patient",
+        "zeroNegligenceAck": true
+      },
+      "walletBalanceInr": 350,
+      "walletSafetyPin": "4829",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-25T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_001",
+        "lastPaymentId": "pay_seed_49_001"
+      }
+    },
+    {
+      "id": "user-patient-2",
+      "growLifeUserId": "GRW-PT-1002",
+      "phone": "+919876543211",
+      "name": "Meera Deshmukh",
+      "role": "patient",
+      "address": "58 HAL 3rd Stage, Indiranagar, Bengaluru",
+      "coords": {
+        "lat": 12.9718,
+        "lng": 77.6512
+      },
+      "favoriteStaffIds": [
+        "staff-amb-1"
+      ],
+      "favoritePatientIds": [],
+      "familyMembers": [],
+      "policyConsent": {
+        "version": "2026.1-NMC-NCISM-DPDP",
+        "acceptedAt": "2026-11-22T10:00:00.000Z",
+        "role": "patient",
+        "zeroNegligenceAck": true
+      },
+      "walletBalanceInr": 420,
+      "walletSafetyPin": "5190",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-25T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_008",
+        "lastPaymentId": "pay_seed_49_008"
+      }
+    },
+    {
+      "id": "user-staff-1",
+      "growLifeUserId": "GRW-DR-2001",
+      "phone": "+919820111223",
+      "name": "Dr. Meera Nair, MD",
+      "role": "staff",
+      "staffId": "staff-doc-1",
+      "specialty": "doctor-visit",
+      "registrationNumber": "KMC-84920",
+      "address": "Koramangala Clinical Hub, Bengaluru",
+      "coords": {
+        "lat": 12.9352,
+        "lng": 77.6245
+      },
+      "favoriteStaffIds": [
+        "staff-nurse-1",
+        "staff-ayur-1"
+      ],
+      "favoritePatientIds": [
+        "user-patient-1"
+      ],
+      "walletBalanceInr": 200,
+      "walletSafetyPin": "7315",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-21T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_002",
+        "lastPaymentId": "pay_seed_49_002"
+      }
+    },
+    {
+      "id": "user-staff-pedia-1",
+      "growLifeUserId": "GRW-DR-2014",
+      "phone": "+919820111234",
+      "name": "Dr. Rohini Deshmukh, MD (Pediatrics)",
+      "role": "staff",
+      "staffId": "staff-pedia-1",
+      "specialty": "doctor-visit",
+      "registrationNumber": "KMC-77412",
+      "address": "Indiranagar Pediatric Care Clinic, Bengaluru",
+      "coords": {
+        "lat": 12.9742,
+        "lng": 77.6419
+      },
+      "favoriteStaffIds": [],
+      "favoritePatientIds": [],
+      "walletBalanceInr": 200,
+      "walletSafetyPin": "5182",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-21T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_004",
+        "lastPaymentId": "pay_seed_49_004"
+      }
+    },
+    {
+      "id": "user-staff-gyne-1",
+      "growLifeUserId": "GRW-DR-2015",
+      "phone": "+919820111235",
+      "name": "Dr. Kavita Subramanian, MS (OB-GYN)",
+      "role": "staff",
+      "staffId": "staff-gyne-1",
+      "specialty": "doctor-visit",
+      "registrationNumber": "KMC-68305",
+      "address": "HSR Women & Maternal Wellness Desk, Bengaluru",
+      "coords": {
+        "lat": 12.9121,
+        "lng": 77.6446
+      },
+      "favoriteStaffIds": [],
+      "favoritePatientIds": [],
+      "walletBalanceInr": 200,
+      "walletSafetyPin": "6249",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-21T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_005",
+        "lastPaymentId": "pay_seed_49_005"
+      }
+    },
+    {
+      "id": "user-ambulance-1",
+      "growLifeUserId": "GRW-AM-2017",
+      "phone": "+919845111108",
+      "name": "Vikram Rathore · Rapid ALS Ambulance",
+      "role": "staff",
+      "staffId": "staff-amb-1",
+      "specialty": "ambulance-service",
+      "registrationNumber": "KA03-AMB-4410",
+      "address": "CMH Road Emergency Bay, Indiranagar, Bengaluru",
+      "coords": {
+        "lat": 12.9789,
+        "lng": 77.6321
+      },
+      "favoriteStaffIds": [
+        "staff-doc-1"
+      ],
+      "favoritePatientIds": [],
+      "walletBalanceInr": 250,
+      "walletSafetyPin": "4410",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-25T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_006",
+        "lastPaymentId": "pay_seed_49_006"
+      }
+    },
+    {
+      "id": "user-ambulance-pending-1",
+      "growLifeUserId": "GRW-AM-2019",
+      "phone": "+919845111109",
+      "name": "Rajesh Shetty · Lifeguard Ambulance",
+      "role": "staff",
+      "staffId": "staff-amb-pending-1",
+      "specialty": "ambulance-service",
+      "registrationNumber": "KA05-AMB-9920",
+      "address": "Jayanagar 4th Block Dispatch Yard, Bengaluru",
+      "coords": {
+        "lat": 12.9299,
+        "lng": 77.5838
+      },
+      "favoriteStaffIds": [],
+      "favoritePatientIds": [],
+      "walletBalanceInr": 100,
+      "walletSafetyPin": "9920",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-25T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_007",
+        "lastPaymentId": "pay_seed_49_007"
+      }
+    },
+    {
+      "id": "user-admin-1",
+      "growLifeUserId": "GRW-AD-9001",
+      "phone": "+919900000001",
+      "name": "Dr. Vikram Kulkarni (Verification Officer)",
+      "role": "admin",
+      "address": "Grow-Life Clinical Governance Desk, Bengaluru",
+      "coords": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      "favoriteStaffIds": [],
+      "favoritePatientIds": [],
+      "walletBalanceInr": 500,
+      "walletSafetyPin": "9042",
+      "walletLocked": false,
+      "subscription": {
+        "planName": "Grow-Life Care Pass (Monthly)",
+        "monthlyFeeInr": 49,
+        "status": "active",
+        "renewsAt": "2027-01-29T15:20:21.960Z",
+        "lastOrderId": "ord_seed_49_003",
+        "lastPaymentId": "pay_seed_49_003"
+      }
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-doc-1",
+      "name": "Dr. Meera Nair, MD",
+      "roleTitle": "Senior Allopathic Physician",
+      "discipline": "allopathic",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "MBBS, MD (Internal Medicine)",
+      "qualificationBadge": "MD Internal Medicine (Post-Grad) · 11 yrs",
+      "specializations": [
+        "Acute Fever & Viral Infections",
+        "Respiratory & Nebulization",
+        "Diabetes & Hypertension Care"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 9 min away",
+      "avatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "homeVisitFeeInr": 799,
+      "videoRatePerMinInr": 25,
+      "serviceIds": [
+        "doctor-visit"
+      ],
+      "registrationNumber": "KMC-84920",
+      "experienceYears": 11,
+      "rating": 4.9,
+      "ratingCount": 148,
+      "completedVisits": 412,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-09-10T09:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9688,
+        "lng": 77.6321,
+        "headingDeg": 35,
+        "speedKmh": 24,
+        "etaMinutes": 9,
+        "statusLabel": "En route on 12th Main Rd",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-101",
+          "type": "Medical Registration (NMC)",
+          "fileName": "kmc_registration_84920.pdf",
+          "fileSizeKb": 420,
+          "checksumSha256": "e7746f06325c58e256660e24850fa2c4e17a441880af4980b50300ce09dd399b",
+          "uploadedAt": "2026-09-08T11:20:00.000Z",
+          "status": "verified",
+          "reviewerNotes": "Verified with Karnataka Medical Council registry."
+        },
+        {
+          "id": "doc-102",
+          "type": "Government Photo ID (Aadhaar)",
+          "fileName": "aadhaar_ekyc_masked.pdf",
+          "fileSizeKb": 215,
+          "checksumSha256": "1424b99f9e68113c86d71cb93dd91753bad26d4b73e719d18aa9ee369761b58b",
+          "uploadedAt": "2026-09-08T11:22:00.000Z",
+          "status": "verified"
+        },
+        {
+          "id": "doc-103",
+          "type": "Police Clearance Certificate",
+          "fileName": "pcc_bengaluru_2026.pdf",
+          "fileSizeKb": 310,
+          "checksumSha256": "561694d2a50b2cf860e4a3e77194113cb8acad7c7c2b75cf97d09ce021533f53",
+          "uploadedAt": "2026-09-08T11:25:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-doc-2",
+      "name": "Dr. Vikramaditya Sen, MBBS",
+      "roleTitle": "Allopathic General Physician",
+      "discipline": "allopathic",
+      "qualificationLevel": "graduate",
+      "isDoctor": true,
+      "qualificationDegree": "MBBS (Graduation · NMC Registered)",
+      "qualificationBadge": "MBBS General Physician (Graduate) · 8 yrs",
+      "specializations": [
+        "Pediatric & Senior Home Care",
+        "Gastroenterology & Hydration IV",
+        "Post-Surgical Clinical Review"
+      ],
+      "presentAvailabilityLabel": "Available Now · 12 min away",
+      "avatarUrl": "/src/assets/images/grow_life_hero_care_1795882004620.jpg",
+      "homeVisitFeeInr": 499,
+      "videoRatePerMinInr": 16,
+      "serviceIds": [
+        "doctor-visit"
+      ],
+      "registrationNumber": "KMC-91244",
+      "experienceYears": 8,
+      "rating": 4.82,
+      "ratingCount": 97,
+      "completedVisits": 289,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-02T09:00:00.000Z",
+      "walletBalanceInr": 240,
+      "currentLocation": {
+        "lat": 12.9718,
+        "lng": 77.6285,
+        "headingDeg": 62,
+        "speedKmh": 22,
+        "etaMinutes": 12,
+        "statusLabel": "Active near Halasuru Hub",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-104",
+          "type": "Medical Registration (NMC)",
+          "fileName": "kmc_registration_91244.pdf",
+          "fileSizeKb": 390,
+          "checksumSha256": "6fb5a79f1ea47454086f8bddc6581e0f0208f1ab5b112e1c3284054195a822fc",
+          "uploadedAt": "2026-10-01T10:10:00.000Z",
+          "status": "verified",
+          "reviewerNotes": "Active NMC MBBS graduation registration verified."
+        }
+      ]
+    },
+    {
+      "id": "staff-pedia-1",
+      "name": "Dr. Rohini Deshmukh, MD",
+      "roleTitle": "Senior Pediatrician (Child Specialist)",
+      "discipline": "pediatrician",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "MBBS, MD (Pediatrics) · IAP Fellow",
+      "qualificationBadge": "MD Pediatrics (Post-Grad) · 10 yrs",
+      "specializations": [
+        "Infant & Child Fever, Cough & Growth Check",
+        "Pediatric Immunization & Nutrition Counsel",
+        "Neonatal Follow-Up & Allergy Care"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 11 min away",
+      "avatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "homeVisitFeeInr": 799,
+      "videoRatePerMinInr": 25,
+      "serviceIds": [
+        "doctor-visit"
+      ],
+      "registrationNumber": "KMC-77412",
+      "experienceYears": 10,
+      "rating": 4.94,
+      "ratingCount": 118,
+      "completedVisits": 315,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-04T09:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9742,
+        "lng": 77.6419,
+        "headingDeg": 48,
+        "speedKmh": 20,
+        "etaMinutes": 11,
+        "statusLabel": "On pediatric home round in Indiranagar",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-105",
+          "type": "Medical Registration (NMC)",
+          "fileName": "kmc_md_pediatrics_77412.pdf",
+          "fileSizeKb": 410,
+          "checksumSha256": "bc75d4c04fe8f20c121ec22cdcc56426c3ff4ca8fc4c8ca6299b49bcd0555bb8",
+          "uploadedAt": "2026-10-03T10:00:00.000Z",
+          "status": "verified",
+          "reviewerNotes": "Verified MD Pediatrics & IAP fellowship credentials."
+        }
+      ]
+    },
+    {
+      "id": "staff-gyne-1",
+      "name": "Dr. Kavita Subramanian, MS",
+      "roleTitle": "Senior Gynecologist & Obstetrician",
+      "discipline": "gynecology",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "MBBS, MS (Obstetrics & Gynecology)",
+      "qualificationBadge": "MS OB-GYN (Post-Grad) · 13 yrs",
+      "specializations": [
+        "Prenatal & Postnatal Home Assessment",
+        "PCOS, Menstrual & Hormonal Care",
+        "Maternal Vitals & Lactation Support"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 13 min away",
+      "avatarUrl": "/src/assets/images/doctor_vitals_education_1796134549116.jpg",
+      "homeVisitFeeInr": 849,
+      "videoRatePerMinInr": 26,
+      "serviceIds": [
+        "doctor-visit"
+      ],
+      "registrationNumber": "KMC-68305",
+      "experienceYears": 13,
+      "rating": 4.96,
+      "ratingCount": 134,
+      "completedVisits": 362,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-05T09:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9521,
+        "lng": 77.6382,
+        "headingDeg": 25,
+        "speedKmh": 21,
+        "etaMinutes": 13,
+        "statusLabel": "En route from Koramangala Women Wellness Desk",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-106",
+          "type": "Medical Registration (NMC)",
+          "fileName": "kmc_ms_obgyn_68305.pdf",
+          "fileSizeKb": 430,
+          "checksumSha256": "6301528383ca2a3323b80740edf82a771631c95ce4973cc3fb4ff04b43d9f096",
+          "uploadedAt": "2026-10-04T10:00:00.000Z",
+          "status": "verified",
+          "reviewerNotes": "Verified MS Obstetrics & Gynecology specialist registration."
+        }
+      ]
+    },
+    {
+      "id": "staff-ayur-1",
+      "name": "Vaidya Ananya Iyer, MD (Ayurveda)",
+      "roleTitle": "Senior Ayurveda Physician",
+      "discipline": "ayurveda",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "BAMS, MD (Kayachikitsa)",
+      "qualificationBadge": "MD Ayurveda (Post-Grad) · 12 yrs",
+      "specializations": [
+        "Nadi Pariksha & Panchakarma Prescription",
+        "Chronic Joint & Lumbar Vata Care",
+        "Metabolic & Gut Rasayana"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 15 min away",
+      "avatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "homeVisitFeeInr": 699,
+      "videoRatePerMinInr": 20,
+      "serviceIds": [
+        "panchakarma"
+      ],
+      "registrationNumber": "KAUPB-11408",
+      "experienceYears": 12,
+      "rating": 5,
+      "ratingCount": 86,
+      "completedVisits": 240,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-09-25T16:00:00.000Z",
+      "walletBalanceInr": 260,
+      "currentLocation": {
+        "lat": 12.9891,
+        "lng": 77.6302,
+        "headingDeg": 145,
+        "speedKmh": 16,
+        "etaMinutes": 15,
+        "statusLabel": "Preparing herbal kit in Ulsoor",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-501",
+          "type": "Ayurveda BAMS Registration",
+          "fileName": "kaupb_bams_11408.pdf",
+          "fileSizeKb": 460,
+          "checksumSha256": "8d2c038d8ac4623feacb44f91c39033ef74c2340bc43564c176207c29f2aaafc",
+          "uploadedAt": "2026-09-24T10:30:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-ayur-2",
+      "name": "Dr. Raghavendra Joshi, BAMS",
+      "roleTitle": "Ayurveda Physician",
+      "discipline": "ayurveda",
+      "qualificationLevel": "graduate",
+      "isDoctor": true,
+      "qualificationDegree": "BAMS (Ayurvedacharya · Graduation)",
+      "qualificationBadge": "BAMS Ayurveda (Graduate) · 9 yrs",
+      "specializations": [
+        "Migraine, Stress & Sleep Balance",
+        "Special Panchakarma Rx Supervision",
+        "Digestive Agni & Acidity Protocol"
+      ],
+      "presentAvailabilityLabel": "Available Now · 19 min away",
+      "avatarUrl": "/src/assets/images/service_panchakarma_1795882004954.jpg",
+      "homeVisitFeeInr": 449,
+      "videoRatePerMinInr": 14,
+      "serviceIds": [
+        "panchakarma"
+      ],
+      "registrationNumber": "KAUPB-14922",
+      "experienceYears": 9,
+      "rating": 4.85,
+      "ratingCount": 74,
+      "completedVisits": 195,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-08T11:30:00.000Z",
+      "walletBalanceInr": 220,
+      "currentLocation": {
+        "lat": 12.9651,
+        "lng": 77.6415,
+        "headingDeg": 110,
+        "speedKmh": 18,
+        "etaMinutes": 19,
+        "statusLabel": "Available near Jeevanbheema Nagar",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-502",
+          "type": "Ayurveda BAMS Registration",
+          "fileName": "kaupb_bams_14922.pdf",
+          "fileSizeKb": 410,
+          "checksumSha256": "46d9fbe887affb8882da38bbb3458776d3ab07fa5ce645972949df19361cbe5b",
+          "uploadedAt": "2026-10-07T09:30:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-homeo-1",
+      "name": "Dr. Aarushi Kulkarni, MD (Hom.)",
+      "roleTitle": "Senior Homeopathy Physician",
+      "discipline": "homeopathy",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "BHMS, MD (Homeopathic Materia Medica)",
+      "qualificationBadge": "MD Homeopathy (Post-Grad) · 10 yrs",
+      "specializations": [
+        "Allergic Rhinitis, Asthma & Skin Care",
+        "Pediatric Constitutional Remedies",
+        "Hormonal & Migraine Management"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · Video & Home",
+      "avatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "homeVisitFeeInr": 599,
+      "videoRatePerMinInr": 18,
+      "serviceIds": [
+        "doctor-visit"
+      ],
+      "registrationNumber": "KBHMC-6214",
+      "experienceYears": 10,
+      "rating": 4.87,
+      "ratingCount": 64,
+      "completedVisits": 172,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-14T09:00:00.000Z",
+      "walletBalanceInr": 210,
+      "currentLocation": {
+        "lat": 12.9762,
+        "lng": 77.6371,
+        "headingDeg": 80,
+        "speedKmh": 15,
+        "etaMinutes": 14,
+        "statusLabel": "Consulting near Indiranagar 100ft Rd",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-510",
+          "type": "Medical Registration (NMC)",
+          "fileName": "kbhmc_md_hom_6214.pdf",
+          "fileSizeKb": 375,
+          "checksumSha256": "b53d9a32c60738edd01b25b96a8f5d9fc33c627c81830a7f84768045843b24d0",
+          "uploadedAt": "2026-10-13T10:00:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-dental-1",
+      "name": "Dr. Karanveer Singh, BDS",
+      "roleTitle": "Dental Health & Oral Medicine Doctor",
+      "discipline": "dental",
+      "qualificationLevel": "graduate",
+      "isDoctor": true,
+      "qualificationDegree": "BDS (Dental Council Registered · Graduation)",
+      "qualificationBadge": "BDS Dental Surgeon (Graduate) · 7 yrs",
+      "specializations": [
+        "Acute Toothache & Abscess Triage",
+        "Post-Extraction Pain & Dressing Care",
+        "Oral Ulcer & Gum Infection Consult"
+      ],
+      "presentAvailabilityLabel": "Available Now · Video & Home Triage",
+      "avatarUrl": "/src/assets/images/fresh_care_dental_health_1797331426656.jpg",
+      "homeVisitFeeInr": 449,
+      "videoRatePerMinInr": 15,
+      "serviceIds": [
+        "dental-health",
+        "doctor-visit"
+      ],
+      "registrationNumber": "KSDC-24819",
+      "experienceYears": 7,
+      "rating": 4.78,
+      "ratingCount": 52,
+      "completedVisits": 138,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-16T09:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9695,
+        "lng": 77.6442,
+        "headingDeg": 170,
+        "speedKmh": 19,
+        "etaMinutes": 16,
+        "statusLabel": "Near HAL 2nd Stage",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-511",
+          "type": "Dental Council Registration (DCI)",
+          "fileName": "ksdc_bds_24819.pdf",
+          "fileSizeKb": 350,
+          "checksumSha256": "e3f0b9342e0be2b10aaf19fdceaa0c3b5d35f0ad1174bdb21bc8ee999f486949",
+          "uploadedAt": "2026-10-15T10:00:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-dental-2",
+      "name": "Dr. Neha Deshpande, MDS",
+      "roleTitle": "Senior Dental Surgeon & Prosthodontics Specialist",
+      "discipline": "dental",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "MDS Endodontics & Senior Oral Rehab (DCI)",
+      "qualificationBadge": "MDS Dental Specialist (Post-Grad) · 10 yrs",
+      "specializations": [
+        "Senior Denture & Implant Checkups",
+        "Root Canal & Severe Toothache Emergency",
+        "Portable Scaling & Gum Care at Home"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 14 min away",
+      "avatarUrl": "/src/assets/images/fresh_care_dental_health_1797331426656.jpg",
+      "homeVisitFeeInr": 649,
+      "videoRatePerMinInr": 20,
+      "serviceIds": [
+        "dental-health",
+        "doctor-visit"
+      ],
+      "registrationNumber": "KSDC-18340",
+      "experienceYears": 10,
+      "rating": 4.91,
+      "ratingCount": 89,
+      "completedVisits": 241,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-16T11:30:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9768,
+        "lng": 77.6382,
+        "headingDeg": 45,
+        "speedKmh": 21,
+        "etaMinutes": 14,
+        "statusLabel": "Carrying portable dental triage kit near 12th Main",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-512",
+          "type": "Dental Council Registration (DCI)",
+          "fileName": "ksdc_mds_18340.pdf",
+          "fileSizeKb": 412,
+          "checksumSha256": "11a130257c8e8371e85c54458b261fc40dc7af32c7ecff5f85ffee2a91d5d507",
+          "uploadedAt": "2026-10-16T10:00:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-nurse-1",
+      "name": "Kavya Menon, B.Sc Nursing",
+      "roleTitle": "Trusted Home-Care Nurse",
+      "discipline": "nursing",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "B.Sc (Hons) Critical Care Nursing",
+      "qualificationBadge": "B.Sc Critical Care Nursing · 8 yrs",
+      "specializations": [
+        "Sterile IV Infusion & Cannulation",
+        "Post-Surgical Wound Dressing",
+        "Senior Vitals & Palliative Care"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 14 min away",
+      "avatarUrl": "/src/assets/images/nurse_care_portrait_1795966766916.jpg",
+      "serviceIds": [
+        "nursing-care"
+      ],
+      "registrationNumber": "KNC-31204",
+      "experienceYears": 8,
+      "rating": 4.8,
+      "ratingCount": 112,
+      "completedVisits": 328,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-09-14T10:15:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9841,
+        "lng": 77.6485,
+        "headingDeg": 210,
+        "speedKmh": 18,
+        "etaMinutes": 14,
+        "statusLabel": "Active near CMH Road",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-201",
+          "type": "Nursing Council License",
+          "fileName": "knc_license_31204.pdf",
+          "fileSizeKb": 380,
+          "checksumSha256": "3609f417cc446a47932931736cf012a1b7a82476912a0a4af156ab208599aec3",
+          "uploadedAt": "2026-09-12T08:00:00.000Z",
+          "status": "verified"
+        },
+        {
+          "id": "doc-202",
+          "type": "Police Clearance Certificate",
+          "fileName": "pcc_kavya_2026.pdf",
+          "fileSizeKb": 290,
+          "checksumSha256": "284bd33458d2723b94e5b82e2165ecd6cbd4859d7a5c3c7d25dec9b9e7593ceb",
+          "uploadedAt": "2026-09-12T08:05:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-physio-1",
+      "name": "Dr. Siddharth Rao, MPT",
+      "roleTitle": "Orthopedic, Neuro & Speech Rehab Physiotherapist",
+      "discipline": "physiotherapy",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "MPT (Orthopedics, Neuro & Speech Rehab)",
+      "qualificationBadge": "MPT Ortho, Neuro & Speech · 9 yrs",
+      "specializations": [
+        "Speech & Swallowing (SLP) Rehab",
+        "Stroke Neuro & Knee Replacement",
+        "Portable TENS, IFT & Ultrasound"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 18 min away",
+      "avatarUrl": "/src/assets/images/physio_specialist_portrait_1795966767893.jpg",
+      "serviceIds": [
+        "physiotherapy"
+      ],
+      "registrationNumber": "IAP-55192",
+      "experienceYears": 9,
+      "rating": 4.7,
+      "ratingCount": 94,
+      "completedVisits": 274,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-09-18T14:30:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9612,
+        "lng": 77.6389,
+        "headingDeg": 0,
+        "speedKmh": 0,
+        "etaMinutes": 18,
+        "statusLabel": "Stationed at Domlur Hub",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-301",
+          "type": "Physiotherapy Degree (BPT/MPT)",
+          "fileName": "mpt_ortho_degree_55192.pdf",
+          "fileSizeKb": 512,
+          "checksumSha256": "b66d560e5b7056c53c16d976a750c5a0ea2c06f414197c989fc2b31bac309094",
+          "uploadedAt": "2026-09-17T09:10:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-pk-1",
+      "name": "Nandini Kulkarni",
+      "roleTitle": "Certified Panchakarma Therapist",
+      "discipline": "panchakarma",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "Diploma in Panchakarma & Abhyanga (BAMS-Supervised)",
+      "qualificationBadge": "Panchakarma Therapist · 7 yrs",
+      "specializations": [
+        "Warm Abhyanga & Herbal Swedana",
+        "Shirodhara Stress Therapy",
+        "Kati, Janu & Nasya Therapies"
+      ],
+      "presentAvailabilityLabel": "Available Now · 17 min away",
+      "avatarUrl": "/src/assets/images/service_panchakarma_1795882004954.jpg",
+      "serviceIds": [
+        "panchakarma"
+      ],
+      "registrationNumber": "PKT-30412",
+      "experienceYears": 7,
+      "rating": 4.88,
+      "ratingCount": 68,
+      "completedVisits": 184,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-12T10:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9804,
+        "lng": 77.6245,
+        "headingDeg": 95,
+        "speedKmh": 19,
+        "etaMinutes": 17,
+        "statusLabel": "Carrying portable steam & taila kit",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-503",
+          "type": "Ayurveda BAMS Registration",
+          "fileName": "panchakarma_therapist_cert_30412.pdf",
+          "fileSizeKb": 360,
+          "checksumSha256": "78b8a0e791e4348a127d1a5c95d454e05b6ace35c202656f8618b6e6e91f4d71",
+          "uploadedAt": "2026-10-11T09:00:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-lab-1",
+      "name": "Rohan Deshmukh",
+      "roleTitle": "Doorstep NABL Lab Phlebotomist",
+      "discipline": "lab-diagnostics",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "DMLT · NABL Cold-Chain Certified",
+      "qualificationBadge": "DMLT · NABL Cold-Chain · 6 yrs",
+      "specializations": [
+        "Fasting CBC, HbA1c, Thyroid & Lipid",
+        "2–8 °C Cold-Chain Specimen Transit",
+        "Painless Butterfly Needle Draw"
+      ],
+      "presentAvailabilityLabel": "Cold-Chain Van Ready · 11 min away",
+      "avatarUrl": "/src/assets/images/service_lab_diagnostics_1795882005488.jpg",
+      "serviceIds": [
+        "lab-test"
+      ],
+      "registrationNumber": "NABL-PH-9021",
+      "experienceYears": 6,
+      "rating": 4.6,
+      "ratingCount": 203,
+      "completedVisits": 615,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-09-21T09:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9742,
+        "lng": 77.6512,
+        "headingDeg": 290,
+        "speedKmh": 28,
+        "etaMinutes": 11,
+        "statusLabel": "Cold-chain van on HAL 2nd Stage",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-401",
+          "type": "NABL Phlebotomy Certificate",
+          "fileName": "nabl_coldchain_9021.pdf",
+          "fileSizeKb": 340,
+          "checksumSha256": "f510ddd16adeba8b982a5cf1a9766aba827c5612b411cc70a661ca01aa58fc3b",
+          "uploadedAt": "2026-09-20T12:00:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-psych-1",
+      "name": "Dr. Kavita Iyer, M.Phil (RCI)",
+      "roleTitle": "Clinical Psychologist & CBT Specialist",
+      "discipline": "psychology",
+      "qualificationLevel": "postgraduate",
+      "isDoctor": true,
+      "qualificationDegree": "M.Phil Clinical Psychology (RCI Licensed)",
+      "qualificationBadge": "M.Phil Clinical Psych (RCI) · 10 yrs",
+      "specializations": [
+        "CBT for Anxiety, Panic & Stress",
+        "CBT-I Sleep & Insomnia Recovery",
+        "Post-Illness Emotional Recovery"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · Home & Video",
+      "avatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "homeVisitFeeInr": 799,
+      "videoRatePerMinInr": 20,
+      "serviceIds": [
+        "psychology-therapy"
+      ],
+      "registrationNumber": "RCI-A68421",
+      "experienceYears": 10,
+      "rating": 4.94,
+      "ratingCount": 112,
+      "completedVisits": 318,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-02T11:00:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9718,
+        "lng": 77.6419,
+        "headingDeg": 110,
+        "speedKmh": 18,
+        "etaMinutes": 14,
+        "statusLabel": "Near Indiranagar 100 Feet Rd",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-601",
+          "type": "Psychology Council License (RCI)",
+          "fileName": "rci_clinical_psych_a68421.pdf",
+          "fileSizeKb": 385,
+          "checksumSha256": "eb2c119bb19c01180ba90977db4b5ac54321c99f1cdecb29b4832564285ddb7e",
+          "uploadedAt": "2026-10-01T10:15:00.000Z",
+          "status": "verified",
+          "reviewerNotes": "Verified with Rehabilitation Council of India CRR."
+        }
+      ]
+    },
+    {
+      "id": "staff-psych-2",
+      "name": "Raghavendra Kulkarni, M.Sc",
+      "roleTitle": "Counseling & Mind-Body Recovery Psychologist",
+      "discipline": "psychology",
+      "qualificationLevel": "graduate",
+      "isDoctor": true,
+      "qualificationDegree": "M.Sc Counseling Psychology · Trauma & Caregiver Support",
+      "qualificationBadge": "M.Sc Counseling Psych · 7 yrs",
+      "specializations": [
+        "Caregiver & Family Burnout Therapy",
+        "Chronic Illness Emotional Pacing",
+        "Mindfulness & Breath Grounding"
+      ],
+      "presentAvailabilityLabel": "Available Now · 16 min away",
+      "avatarUrl": "/src/assets/images/physio_specialist_portrait_1795966767893.jpg",
+      "homeVisitFeeInr": 599,
+      "videoRatePerMinInr": 15,
+      "serviceIds": [
+        "psychology-therapy"
+      ],
+      "registrationNumber": "RCI-B49103",
+      "experienceYears": 7,
+      "rating": 4.86,
+      "ratingCount": 74,
+      "completedVisits": 196,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-08T09:30:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9545,
+        "lng": 77.6284,
+        "headingDeg": 215,
+        "speedKmh": 21,
+        "etaMinutes": 16,
+        "statusLabel": "Stationed at Koramangala 4th Block",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-602",
+          "type": "Psychology Council License (RCI)",
+          "fileName": "counseling_psych_b49103.pdf",
+          "fileSizeKb": 310,
+          "checksumSha256": "7abec061daafb4e3ed7acb1292f4904710217cef7fb3df12faa8853662e42217",
+          "uploadedAt": "2026-10-07T08:40:00.000Z",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "staff-amb-1",
+      "name": "Vikram Rathore · Rapid ALS Ambulance",
+      "roleTitle": "24×7 Ambulance Operator & Certified EMT",
+      "discipline": "ambulance",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "BLS / ALS Emergency Medical Technician · RTO Permit KA-03-AMB-108",
+      "qualificationBadge": "ALS ICU Ambulance + EMT · 8 yrs",
+      "specializations": [
+        "Cardiac & Stroke Emergency Transfer",
+        "Onboard Oxygen & Multipara Monitor",
+        "Senior Stretcher & Hospital Discharge Transport"
+      ],
+      "presentAvailabilityLabel": "On Standby Now · 8 min away",
+      "avatarUrl": "/src/assets/images/fresh_care_ambulance_service_1797331427926.jpg",
+      "homeVisitFeeInr": 999,
+      "serviceIds": [
+        "ambulance-service"
+      ],
+      "registrationNumber": "KA03-AMB-4410",
+      "experienceYears": 8,
+      "rating": 4.92,
+      "ratingCount": 146,
+      "completedVisits": 412,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-10T08:00:00.000Z",
+      "walletBalanceInr": 250,
+      "currentLocation": {
+        "lat": 12.9789,
+        "lng": 77.6321,
+        "headingDeg": 65,
+        "speedKmh": 34,
+        "etaMinutes": 8,
+        "statusLabel": "Oxygen & ICU Ambulance stationed near CMH Junction",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-701",
+          "type": "Ambulance Registration & Permit",
+          "fileName": "ka03_als_ambulance_permit_4410.pdf",
+          "fileSizeKb": 420,
+          "checksumSha256": "b2709cb1967ced6f75438799bfe29560d7bf46cdbd86ac1e8ac6aa70f9058e07",
+          "uploadedAt": "2026-10-09T11:00:00.000Z",
+          "status": "verified",
+          "documentNumber": "KA03-AMB-PERMIT-4410",
+          "vehicleNumber": "KA-03-G-4410",
+          "expiryDate": "2028-10-09",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-10T08:00:00.000Z",
+          "reviewerNotes": "RTO ALS ambulance commercial permit verified."
+        },
+        {
+          "id": "doc-701b",
+          "type": "Vehicle Insurance & Fitness Certificate",
+          "fileName": "ka03_insurance_fitness_4410.pdf",
+          "fileSizeKb": 315,
+          "checksumSha256": "bd66072b686db3f133b24db695eeda42e606a80e06e965c1b12a1c1fd8c51648",
+          "uploadedAt": "2026-10-09T11:02:00.000Z",
+          "status": "verified",
+          "documentNumber": "INS-KA03-889210",
+          "vehicleNumber": "KA-03-G-4410",
+          "expiryDate": "2027-09-30",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-10T08:00:00.000Z",
+          "reviewerNotes": "Comprehensive motor insurance & Form 38 fitness valid."
+        },
+        {
+          "id": "doc-701c",
+          "type": "Driver Commercial License & EMT Cert",
+          "fileName": "driver_dl_emt_vikram_4410.pdf",
+          "fileSizeKb": 280,
+          "checksumSha256": "755c22e76dca3979eea9f68b3ccfbd435c327dc9fc396f24dbc14c49a1d8211f",
+          "uploadedAt": "2026-10-09T11:03:00.000Z",
+          "status": "verified",
+          "documentNumber": "KA03-20160044102",
+          "vehicleNumber": "KA-03-G-4410",
+          "expiryDate": "2029-05-18",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-10T08:00:00.000Z",
+          "reviewerNotes": "Transport badge DL & BLS/ALS EMT certificate verified."
+        },
+        {
+          "id": "doc-701d",
+          "type": "Medical Oxygen & Equipment Checklist",
+          "fileName": "o2_aed_stretcher_audit_4410.pdf",
+          "fileSizeKb": 245,
+          "checksumSha256": "f7b334a95bc2154f2f3b1d9683141fb9f559b435fbbbd2e8b3653c08d741913f",
+          "uploadedAt": "2026-10-09T11:04:00.000Z",
+          "status": "verified",
+          "documentNumber": "EQ-ALS-2026-441",
+          "vehicleNumber": "KA-03-G-4410",
+          "expiryDate": "2027-04-30",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-10T08:00:00.000Z",
+          "reviewerNotes": "Dual B-type O2 cylinders, AED & suction pump audited."
+        },
+        {
+          "id": "doc-702",
+          "type": "Police Clearance Certificate",
+          "fileName": "pcc_vikram_ambulance.pdf",
+          "fileSizeKb": 265,
+          "checksumSha256": "77c0d82d7ed567911a18e46a4393b07ebaa12c2abfc519fe6b1b0e37ef94c10d",
+          "uploadedAt": "2026-10-09T11:05:00.000Z",
+          "status": "verified",
+          "documentNumber": "BLR-PCC-441098",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-10T08:00:00.000Z",
+          "reviewerNotes": "Police clearance verified."
+        }
+      ]
+    },
+    {
+      "id": "staff-amb-2",
+      "name": "Suresh Gowda · CareLine BLS Ambulance",
+      "roleTitle": "Patient Transport & Oxygen Ambulance Partner",
+      "discipline": "ambulance",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "Emergency Trauma First-Responder · Commercial Ambulance Owner",
+      "qualificationBadge": "BLS Oxygen Ambulance · 6 yrs",
+      "specializations": [
+        "Hospital Follow-up & Dialysis Transfer",
+        "Wheelchair, Stretcher & Oxygen Support",
+        "Non-Emergency Inter-Hospital Shift"
+      ],
+      "presentAvailabilityLabel": "On Duty Now · 11 min away",
+      "avatarUrl": "/src/assets/images/fresh_care_ambulance_service_1797331427926.jpg",
+      "homeVisitFeeInr": 899,
+      "serviceIds": [
+        "ambulance-service"
+      ],
+      "registrationNumber": "KA01-AMB-7821",
+      "experienceYears": 6,
+      "rating": 4.85,
+      "ratingCount": 92,
+      "completedVisits": 289,
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-10-14T10:30:00.000Z",
+      "walletBalanceInr": 200,
+      "currentLocation": {
+        "lat": 12.9668,
+        "lng": 77.6494,
+        "headingDeg": 310,
+        "speedKmh": 30,
+        "etaMinutes": 11,
+        "statusLabel": "BLS Oxygen Van ready near Domlur Ring Rd",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-703",
+          "type": "Ambulance Registration & Permit",
+          "fileName": "ka01_bls_ambulance_permit_7821.pdf",
+          "fileSizeKb": 380,
+          "checksumSha256": "768ee4075ee61345689149cc3ae19849e5f0c413b21cee90c3c201a2e3b69fc8",
+          "uploadedAt": "2026-10-13T15:00:00.000Z",
+          "status": "verified",
+          "documentNumber": "KA01-AMB-PERMIT-7821",
+          "vehicleNumber": "KA-01-G-7821",
+          "expiryDate": "2028-06-30",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-14T10:30:00.000Z"
+        },
+        {
+          "id": "doc-704",
+          "type": "Vehicle Insurance & Fitness Certificate",
+          "fileName": "ka01_insurance_fitness_7821.pdf",
+          "fileSizeKb": 290,
+          "checksumSha256": "ae6a89f2fb4955511cbbd143881808983de50c9c4799e553cd136b2ca8fbbed3",
+          "uploadedAt": "2026-10-13T15:04:00.000Z",
+          "status": "verified",
+          "documentNumber": "INS-KA01-782190",
+          "vehicleNumber": "KA-01-G-7821",
+          "expiryDate": "2027-08-15",
+          "verifiedByName": "Dr. Vikram Kulkarni (Verification Officer)",
+          "verifiedAt": "2026-10-14T10:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "staff-amb-pending-1",
+      "name": "Rajesh Shetty · Lifeguard Ambulance",
+      "roleTitle": "Ambulance Owner & BLS Operator (Applicant)",
+      "discipline": "ambulance",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "BLS Oxygen Stretcher Van · RTO Commercial Permit Applicant",
+      "qualificationBadge": "BLS Oxygen Van · Applicant",
+      "specializations": [
+        "Hospital Transfer & Oxygen Support",
+        "Senior Citizen Stretcher Assist"
+      ],
+      "presentAvailabilityLabel": "Awaiting Vehicle & EMT Document Review",
+      "avatarUrl": "/src/assets/images/fresh_care_ambulance_service_1797331427926.jpg",
+      "serviceIds": [
+        "ambulance-service"
+      ],
+      "registrationNumber": "KA05-AMB-9920",
+      "experienceYears": 4,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "completedVisits": 0,
+      "verificationStatus": "pending",
+      "verifiedAt": null,
+      "walletBalanceInr": 100,
+      "currentLocation": {
+        "lat": 12.9299,
+        "lng": 77.5838,
+        "headingDeg": 180,
+        "speedKmh": 0,
+        "etaMinutes": 16,
+        "statusLabel": "Awaiting ambulance RC & insurance clearance",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-705",
+          "type": "Ambulance Registration & Permit",
+          "fileName": "ka05_rto_ambulance_rc_9920.pdf",
+          "fileSizeKb": 410,
+          "checksumSha256": "b3526c4d7675c295cc55e44d2c01a508ae50557eb1ae9be76388d80ee895b425",
+          "uploadedAt": "2026-12-01T09:15:00.000Z",
+          "status": "pending",
+          "documentNumber": "KA05-AMB-PERMIT-9920",
+          "vehicleNumber": "KA-05-AG-9920",
+          "expiryDate": "2028-11-30"
+        },
+        {
+          "id": "doc-706",
+          "type": "Vehicle Insurance & Fitness Certificate",
+          "fileName": "ka05_motor_insurance_9920.pdf",
+          "fileSizeKb": 318,
+          "checksumSha256": "88c74b0381dff338b864f74f6377e1019cfdf3fbfa81b85cba3faf2e46dfaa80",
+          "uploadedAt": "2026-12-01T09:18:00.000Z",
+          "status": "pending",
+          "documentNumber": "INS-KA05-992011",
+          "vehicleNumber": "KA-05-AG-9920",
+          "expiryDate": "2027-11-15"
+        }
+      ]
+    },
+    {
+      "id": "staff-pending-1",
+      "name": "Dr. Arjun Verma, BPT",
+      "roleTitle": "Sports & Spine Physiotherapist (Applicant)",
+      "discipline": "physiotherapy",
+      "qualificationLevel": "allied",
+      "isDoctor": false,
+      "qualificationDegree": "BPT (Sports Rehabilitation)",
+      "qualificationBadge": "BPT Sports Rehab · 5 yrs",
+      "specializations": [
+        "Sports Injury Taping & Rehab",
+        "Lumbar Posture Ergonomics"
+      ],
+      "presentAvailabilityLabel": "Pending License Clearance",
+      "avatarUrl": "/src/assets/images/service_physiotherapy_1795882004843.jpg",
+      "serviceIds": [
+        "physiotherapy"
+      ],
+      "registrationNumber": "IAP-77831",
+      "experienceYears": 5,
+      "rating": 4.5,
+      "ratingCount": 18,
+      "completedVisits": 0,
+      "verificationStatus": "pending",
+      "verifiedAt": null,
+      "currentLocation": {
+        "lat": 12.9592,
+        "lng": 77.6481,
+        "headingDeg": 0,
+        "speedKmh": 0,
+        "etaMinutes": 20,
+        "statusLabel": "Awaiting document clearance",
+        "updatedAt": "2027-01-01T15:20:21.960Z"
+      },
+      "documents": [
+        {
+          "id": "doc-601",
+          "type": "Physiotherapy Degree (BPT/MPT)",
+          "fileName": "bpt_degree_arjun_77831.pdf",
+          "fileSizeKb": 645,
+          "checksumSha256": "65986e02129ae59a0145e4119cb326fd8343b01d5a2f7f5914ef9da78b244f39",
+          "uploadedAt": "2026-11-27T14:20:00.000Z",
+          "status": "pending"
+        },
+        {
+          "id": "doc-602",
+          "type": "Government Photo ID (Aadhaar)",
+          "fileName": "aadhaar_arjun_masked.pdf",
+          "fileSizeKb": 198,
+          "checksumSha256": "86284f24b138deb98a41c07679b796da2158bd476b5f458383f0cd68a4653dfb",
+          "uploadedAt": "2026-11-27T14:22:00.000Z",
+          "status": "pending"
+        },
+        {
+          "id": "doc-603",
+          "type": "Police Clearance Certificate",
+          "fileName": "pcc_arjun_bengaluru.pdf",
+          "fileSizeKb": 312,
+          "checksumSha256": "a503c2d54d5a4817059fe7bcec2f572b68e3eeb7a2f9b9981af3745230396d03",
+          "uploadedAt": "2026-11-27T14:25:00.000Z",
+          "status": "pending"
+        }
+      ]
+    }
+  ],
+  "visits": [
+    {
+      "id": "visit-1001",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2027-01-01T16:02:21.960Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "en_route",
+      "dispatchDecision": "accepted",
+      "acceptedAt": "2027-01-01T15:20:21.960Z",
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-IT1001",
+        "title": "Zero-Negligence Digital E-Consent — Doctor Visit & Medication",
+        "summary": "Mutual digital authorization between Patient (Aarav Sharma) and Care Provider (Dr. Meera Nair, MD) for Doctor Visit & Medication, full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 799,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_1001",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Persistent sore throat and mild evening fever for 2 days.",
+      "reminderSent": true,
+      "createdAt": "2026-11-28T06:30:00.000Z"
+    },
+    {
+      "id": "visit-1003",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication (Evening Follow-up)",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2027-01-01T17:15:21.961Z",
+      "address": "718 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9711,
+        "lng": 77.6458
+      },
+      "status": "scheduled",
+      "dispatchDecision": "pending",
+      "acceptedAt": null,
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-IT1003",
+        "title": "Zero-Negligence Digital E-Consent — Doctor Visit & Medication (Evening Follow-up)",
+        "summary": "Mutual digital authorization between Patient (Aarav Sharma) and Care Provider (Dr. Meera Nair, MD) for Doctor Visit & Medication (Evening Follow-up), full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 799,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_1003",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Post-fever vitals check, chest auscultation & SpO2 review.",
+      "reminderSent": false,
+      "createdAt": "2027-01-01T15:20:21.960Z"
+    },
+    {
+      "id": "visit-1002",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "lab-test",
+      "serviceName": "Lab Test (Home Collection)",
+      "staffId": "staff-lab-1",
+      "staffName": "Rohan Deshmukh",
+      "staffRole": "Certified NABL Phlebotomist",
+      "scheduledAt": "2027-01-02T17:20:21.960Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "scheduled",
+      "dispatchDecision": "pending",
+      "acceptedAt": null,
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-IT1002",
+        "title": "Zero-Negligence Digital E-Consent — Lab Test (Home Collection)",
+        "summary": "Mutual digital authorization between Patient (Aarav Sharma) and Care Provider (Rohan Deshmukh) for Lab Test (Home Collection), full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 349,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_1002",
+      "paymentMethod": "Card ·••4219",
+      "symptomsNote": "Follow-up Vitamin D3 & CBC fasting check.",
+      "reminderSent": false,
+      "createdAt": "2026-11-28T07:10:00.000Z"
+    },
+    {
+      "id": "visit-pkg-1005",
+      "patientId": "user-patient-1",
+      "patientGrowLifeUserId": "GRW-PT-1001",
+      "patientName": "Aarav Sharma",
+      "serviceId": "physiotherapy",
+      "serviceName": "Physiotherapy · 5-Day Rehab Pack",
+      "staffId": "staff-physio-1",
+      "staffGrowLifeUserId": "GRW-PH-2008",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist",
+      "scheduledAt": "2026-12-30T15:20:21.961Z",
+      "selectedSlotId": "slot-morning",
+      "selectedSlotLabel": "Morning Care (08:00–12:00)",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "in_progress",
+      "dispatchDecision": "accepted",
+      "acceptedAt": "2027-01-01T15:20:21.960Z",
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-KG1005",
+        "title": "Zero-Negligence Digital E-Consent — Physiotherapy · 5-Day Rehab Pack",
+        "summary": "Mutual digital authorization between Patient (Aarav Sharma) and Care Provider (Dr. Siddharth Rao, MPT) for Physiotherapy · 5-Day Rehab Pack, full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "therapyPackage": {
+        "packageDays": 5,
+        "packageLabel": "5-Day Rehab Bundle (8% Saved)",
+        "totalSessions": 5,
+        "completedSessions": 2,
+        "bundleDiscountPct": 8,
+        "perSessionPriceInr": 549,
+        "bundleSavingsInr": 219.6,
+        "sessions": [
+          {
+            "sessionNumber": 1,
+            "dayLabel": "Day 1",
+            "scheduledDateLabel": "30 Dec · Morning Care (08:00–12:00)",
+            "status": "completed",
+            "completedAt": "2026-12-30T16:05:21.961Z",
+            "completedByName": "Dr. Siddharth Rao, MPT",
+            "patientAcknowledgedAt": "2026-12-30T16:05:21.961Z",
+            "clinicianNotes": "Baseline knee flexion 85°, gentle isometric quads & ice compression done."
+          },
+          {
+            "sessionNumber": 2,
+            "dayLabel": "Day 2",
+            "scheduledDateLabel": "31 Dec · Morning Care (08:00–12:00)",
+            "status": "completed",
+            "completedAt": "2026-12-31T16:05:21.961Z",
+            "completedByName": "Dr. Siddharth Rao, MPT",
+            "patientAcknowledgedAt": null,
+            "clinicianNotes": "Flexion improved to 100°, patellar glide & assisted heel slides completed."
+          },
+          {
+            "sessionNumber": 3,
+            "dayLabel": "Day 3",
+            "scheduledDateLabel": "01 Jan · Morning Care (08:00–12:00)",
+            "status": "pending",
+            "completedAt": null,
+            "patientAcknowledgedAt": null
+          },
+          {
+            "sessionNumber": 4,
+            "dayLabel": "Day 4",
+            "scheduledDateLabel": "02 Jan · Morning Care (08:00–12:00)",
+            "status": "pending",
+            "completedAt": null,
+            "patientAcknowledgedAt": null
+          },
+          {
+            "sessionNumber": 5,
+            "dayLabel": "Day 5",
+            "scheduledDateLabel": "03 Jan · Morning Care (08:00–12:00)",
+            "status": "pending",
+            "completedAt": null,
+            "patientAcknowledgedAt": null
+          }
+        ],
+        "updatedAt": "2027-01-01T15:20:21.961Z"
+      },
+      "amountPaidInr": 2525.4,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_pkg_1005",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "5-day post-ACL knee mobility & gait recovery sessions at home.",
+      "clinicalSummary": "Post-ACL knee flexion progressing well (85° → 100°). Zero joint effusion.",
+      "medicationsDispensed": [
+        "Cryo cold-pack wrap",
+        "Isometric resistance band (Medium)"
+      ],
+      "consultationSummary": {
+        "diagnosis": "Post-ACL Reconstruction Rehab · Phase 2 Mobility",
+        "clinicalFindings": "Knee flexion improved from 85° to 100° over sessions 1–2; mild patellar tendon tightness without joint effusion.",
+        "vitalsSnapshot": "BP 118/76 · Pulse 74 bpm · Swelling -1.2 cm",
+        "prescriptions": [
+          {
+            "medication": "Cryo Cold Compression Wrap",
+            "dosage": "15 min localized",
+            "frequency": "Twice daily after exercises",
+            "duration": "5 days",
+            "notes": "Keep barrier cloth over knee skin"
+          },
+          {
+            "medication": "Assisted Heel Slides + Quad Sets",
+            "dosage": "3 sets × 12 reps",
+            "frequency": "Morning & Evening",
+            "duration": "Ongoing (Weeks 3–4)",
+            "notes": "Stop immediately if sharp medial knee pain > 4/10"
+          }
+        ],
+        "followUpInstructions": "Continue assisted heel slides and straight-leg raises twice daily. Avoid pivoting or deep squats until Session 5 clearance.",
+        "followUpDueAt": "2027-01-03T15:20:21.962Z",
+        "warningSigns": "Seek prompt review if sudden calf swelling, fever > 100.4°F, or knee locking occurs.",
+        "recordedByName": "Dr. Siddharth Rao, MPT",
+        "recordedByRole": "Orthopedic Physiotherapist",
+        "recordedAt": "2027-01-01T03:20:21.962Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-30T15:20:21.962Z"
+    },
+    {
+      "id": "visit-1004",
+      "patientId": "user-staff-1",
+      "patientName": "Dr. Meera Nair, MD",
+      "serviceId": "nursing-care",
+      "serviceName": "Nursing Care (Booked for Self)",
+      "staffId": "staff-nurse-1",
+      "staffName": "Kavya Menon, B.Sc Nursing",
+      "staffRole": "Trusted Home-Care Nurse",
+      "scheduledAt": "2027-01-01T15:55:21.962Z",
+      "address": "Koramangala Clinical Hub, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9352,
+        "lng": 77.6245
+      },
+      "status": "en_route",
+      "dispatchDecision": "accepted",
+      "acceptedAt": "2027-01-01T15:20:21.960Z",
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-IT1004",
+        "title": "Zero-Negligence Digital E-Consent — Nursing Care (Booked for Self)",
+        "summary": "Mutual digital authorization between Patient (Dr. Meera Nair, MD) and Care Provider (Kavya Menon, B.Sc Nursing) for Nursing Care (Booked for Self), full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 399,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_1004",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "IV hydration & vitals check booked by doctor for personal recovery.",
+      "reminderSent": true,
+      "createdAt": "2027-01-01T15:20:21.960Z"
+    },
+    {
+      "id": "visit-amb-1006",
+      "patientId": "user-patient-2",
+      "patientGrowLifeUserId": "GRW-PT-1002",
+      "patientName": "Meera Deshmukh",
+      "serviceId": "ambulance-service",
+      "serviceName": "Ambulance & Emergency Shift (ALS ICU)",
+      "staffId": "staff-amb-1",
+      "staffGrowLifeUserId": "GRW-AM-2017",
+      "staffName": "Vikram Rathore · Rapid ALS Ambulance",
+      "staffRole": "24×7 Ambulance Operator & Certified EMT",
+      "scheduledAt": "2027-01-01T15:34:21.962Z",
+      "address": "58 HAL 3rd Stage, Indiranagar, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9718,
+        "lng": 77.6512
+      },
+      "status": "en_route",
+      "dispatchDecision": "accepted",
+      "acceptedAt": "2027-01-01T15:20:21.960Z",
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-MB1006",
+        "title": "Zero-Negligence Digital E-Consent — Ambulance & Emergency Shift (ALS ICU)",
+        "summary": "Mutual digital authorization between Patient (Meera Deshmukh) and Care Provider (Vikram Rathore · Rapid ALS Ambulance) for Ambulance & Emergency Shift (ALS ICU), full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 999,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_amb_1006",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Sudden chest discomfort & breathlessness; ALS cardiac monitor + oxygen transfer requested.",
+      "reminderSent": true,
+      "createdAt": "2027-01-01T15:20:21.960Z"
+    },
+    {
+      "id": "visit-amb-1007",
+      "patientId": "user-patient-2",
+      "patientGrowLifeUserId": "GRW-PT-1002",
+      "patientName": "Meera Deshmukh",
+      "serviceId": "ambulance-service",
+      "serviceName": "Ambulance & Emergency Shift (BLS Oxygen)",
+      "staffId": "staff-amb-2",
+      "staffGrowLifeUserId": "GRW-AM-2018",
+      "staffName": "Suresh Gowda · CareLine BLS Ambulance",
+      "staffRole": "Patient Transport & Oxygen Ambulance Partner",
+      "scheduledAt": "2027-01-01T15:48:21.962Z",
+      "address": "142 8th Main, Domlur Layout, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9614,
+        "lng": 77.6388
+      },
+      "status": "scheduled",
+      "dispatchDecision": "pending",
+      "acceptedAt": null,
+      "rejectedByStaffIds": [],
+      "reassignmentHistory": [],
+      "treatmentConsent": {
+        "consentId": "CONS-MB1007",
+        "title": "Zero-Negligence Digital E-Consent — Ambulance & Emergency Shift (BLS Oxygen)",
+        "summary": "Mutual digital authorization between Patient (Meera Deshmukh) and Care Provider (Suresh Gowda · CareLine BLS Ambulance) for Ambulance & Emergency Shift (BLS Oxygen), full allergy/history disclosure, sterile Zero-Negligence SOP adherence, and dual-side digital E-Consent prior to payout release (no photo upload required).",
+        "patientCopyTitle": "Copy 1 · Patient Digital E-Consent",
+        "staffCopyTitle": "Copy 2 · Doctor / Staff Digital E-Consent",
+        "signedByPatientAt": null,
+        "signedByStaffAt": null,
+        "zeroNegligenceAttestedByPatientAt": null,
+        "zeroNegligenceAttestedByStaffAt": null,
+        "noPhotoRequired": true,
+        "patientCopyPhotoUrl": null,
+        "staffCopyPhotoUrl": null,
+        "patientPhotoUploadedAt": null,
+        "staffPhotoUploadedAt": null,
+        "confirmedForPayoutAt": null,
+        "payoutReleasedToStaffInr": 0
+      },
+      "amountPaidInr": 899,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_amb_1007",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Post-dialysis oxygen stretcher transfer from home to hospital.",
+      "reminderSent": false,
+      "createdAt": "2027-01-01T15:20:21.960Z"
+    },
+    {
+      "id": "visit-0998",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "physiotherapy",
+      "serviceName": "Physiotherapy",
+      "staffId": "staff-physio-1",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist",
+      "scheduledAt": "2026-11-22T11:00:00.000Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 549,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_0998",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Right rotator cuff stiffness after gym strain.",
+      "clinicalSummary": "45-min myofascial release + scapular stabilization drills. Range improved +20°.",
+      "medicationsDispensed": [
+        "Topical Diclofenac gel 30g",
+        "Resistance band (Medium)"
+      ],
+      "consultationSummary": {
+        "diagnosis": "Right Supraspinatus Tendinopathy (Mild Overuse Strain)",
+        "clinicalFindings": "Tender anterior subacromial arc at 90° abduction; scapular stabilization improved range by +20° post myofascial release.",
+        "vitalsSnapshot": "BP 120/78 · SpO2 99% · Pain VAS 6/10 → 3/10",
+        "prescriptions": [
+          {
+            "medication": "Diclofenac Diethylamine 1.16% Topical Gel",
+            "dosage": "Pea-sized thin film",
+            "frequency": "Apply topically Twice Daily (BD)",
+            "duration": "7 days",
+            "notes": "Gentle application over right deltoid; wash hands after use"
+          },
+          {
+            "medication": "Vitamin D3 + Calcium Citrate Tablet",
+            "dosage": "1000 IU / 500 mg",
+            "frequency": "Once daily after lunch",
+            "duration": "14 days",
+            "notes": "Take with a full glass of water"
+          }
+        ],
+        "followUpInstructions": "Perform pendulum swings and external rotation band drills (10 reps × 2 sets daily). Avoid overhead barbell presses for 10 days; book follow-up review if overhead reach remains stiff.",
+        "followUpDueAt": "2026-12-02T11:00:00.000Z",
+        "warningSigns": "Contact doctor promptly if nocturnal rest pain worsens or numbness radiates down fingers.",
+        "recordedByName": "Dr. Siddharth Rao, MPT",
+        "recordedByRole": "Orthopedic Physiotherapist",
+        "recordedAt": "2026-11-22T12:00:00.000Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-11-21T16:00:00.000Z"
+    },
+    {
+      "id": "visit-0994",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "panchakarma",
+      "serviceName": "Panchakarma Therapies",
+      "staffId": "staff-ayur-1",
+      "staffName": "Vaidya Ananya Iyer, BAMS",
+      "staffRole": "Panchakarma & Ayurveda Specialist",
+      "scheduledAt": "2026-11-15T09:30:00.000Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 899,
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit_0994",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Lower back stiffness & sleep fatigue.",
+      "clinicalSummary": "Completed Kati Basti with warm Dhanwantharam Taila and mild Bashpa Swedana.",
+      "medicationsDispensed": [
+        "Dhanwantharam Taila 100ml",
+        "Dashamoola Kwatha 200ml"
+      ],
+      "consultationSummary": {
+        "diagnosis": "Kati Graha (Lumbar Paraspinal Stiffness · Vata Predominant)",
+        "clinicalFindings": "Nadi Pariksha showed Vata-Kapha aggravation; paraspinal muscle spasm eased noticeably after 35-min warm Kati Basti.",
+        "vitalsSnapshot": "BP 116/76 · Pulse 72 bpm · Temp 98.2°F",
+        "prescriptions": [
+          {
+            "medication": "Dhanwantharam Taila (Topical Oil)",
+            "dosage": "10 ml warm external",
+            "frequency": "Nightly gentle lumbar abhyanga",
+            "duration": "10 nights",
+            "notes": "Warm bottle in hot water bath before gentle downward strokes"
+          },
+          {
+            "medication": "Dashamoola Kwatha Churnam Decoction",
+            "dosage": "30 ml diluted in warm water",
+            "frequency": "Twice daily before breakfast & dinner",
+            "duration": "7 days",
+            "notes": "Avoid cold refrigerated drinks for 1 hour after intake"
+          }
+        ],
+        "followUpInstructions": "Maintain lumbar warmth, take 10-minute gentle evening walks, and practice Bhujangasana / pelvic tilts every morning. Re-assess lumbosacral flexibility in 10 days.",
+        "followUpDueAt": "2026-11-25T09:30:00.000Z",
+        "warningSigns": "Seek medical evaluation if tingling/numbness radiates below the knee or bladder urgency develops.",
+        "recordedByName": "Vaidya Ananya Iyer, BAMS",
+        "recordedByRole": "Panchakarma & Ayurveda Specialist",
+        "recordedAt": "2026-11-15T10:45:00.000Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-11-14T18:00:00.000Z"
+    },
+    {
+      "id": "visit-hist-01",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2026-12-04T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 249,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 249,
+        "gatewayFeeInr": 4.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 5.02,
+        "staffNetPayoutInr": 249,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-04T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-01",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-04T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-04T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-02",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "lab-test",
+      "serviceName": "Lab Test (Home Collection)",
+      "staffId": "staff-lab-1",
+      "staffName": "Rohan Deshmukh",
+      "staffRole": "Certified NABL Phlebotomist",
+      "scheduledAt": "2026-12-06T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 149,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 149,
+        "gatewayFeeInr": 2.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 7.02,
+        "staffNetPayoutInr": 149,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-06T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-02",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-06T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-06T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-03",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "nursing-care",
+      "serviceName": "Nursing Care",
+      "staffId": "staff-nurse-1",
+      "staffName": "Kavya Menon, B.Sc Nursing",
+      "staffRole": "Critical Home-Care Nurse",
+      "scheduledAt": "2026-12-08T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 199,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 199,
+        "gatewayFeeInr": 3.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 6.02,
+        "staffNetPayoutInr": 199,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-08T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-03",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-08T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-08T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-04",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "physiotherapy",
+      "serviceName": "Physiotherapy",
+      "staffId": "staff-physio-1",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist",
+      "scheduledAt": "2026-12-10T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 299,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 299,
+        "gatewayFeeInr": 5.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 4.02,
+        "staffNetPayoutInr": 299,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-10T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-04",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 4,
+        "submittedAt": "2026-12-10T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-10T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-05",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2026-12-12T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 499,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 499,
+        "gatewayFeeInr": 9.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 0.02,
+        "staffNetPayoutInr": 499,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-12T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-05",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-12T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-12T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-06",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "panchakarma",
+      "serviceName": "Panchakarma Therapies",
+      "staffId": "staff-ayur-1",
+      "staffName": "Vaidya Ananya Iyer, BAMS",
+      "staffRole": "Panchakarma & Ayurveda Specialist",
+      "scheduledAt": "2026-12-14T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 499,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 499,
+        "gatewayFeeInr": 9.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 0.02,
+        "staffNetPayoutInr": 499,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-14T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-06",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-14T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-14T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-07",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "lab-test",
+      "serviceName": "Lab Test (Home Collection)",
+      "staffId": "staff-lab-1",
+      "staffName": "Rohan Deshmukh",
+      "staffRole": "Certified NABL Phlebotomist",
+      "scheduledAt": "2026-12-16T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 149,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 149,
+        "gatewayFeeInr": 2.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 7.02,
+        "staffNetPayoutInr": 149,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-16T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-07",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 4,
+        "submittedAt": "2026-12-16T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-16T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-08",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2026-12-18T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 249,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 249,
+        "gatewayFeeInr": 4.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 5.02,
+        "staffNetPayoutInr": 249,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-18T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-08",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-18T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-18T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-09",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "nursing-care",
+      "serviceName": "Nursing Care",
+      "staffId": "staff-nurse-1",
+      "staffName": "Kavya Menon, B.Sc Nursing",
+      "staffRole": "Critical Home-Care Nurse",
+      "scheduledAt": "2026-12-21T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 399,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 399,
+        "gatewayFeeInr": 7.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 2.02,
+        "staffNetPayoutInr": 399,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-21T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-09",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-21T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-21T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-10",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "physiotherapy",
+      "serviceName": "Physiotherapy",
+      "staffId": "staff-physio-1",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist",
+      "scheduledAt": "2026-12-23T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 299,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 299,
+        "gatewayFeeInr": 5.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 4.02,
+        "staffNetPayoutInr": 299,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-23T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-10",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-23T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-23T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-11",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2026-12-25T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 249,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 249,
+        "gatewayFeeInr": 4.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 5.02,
+        "staffNetPayoutInr": 249,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-25T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-11",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-25T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-25T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-12",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "lab-test",
+      "serviceName": "Lab Test (Home Collection)",
+      "staffId": "staff-lab-1",
+      "staffName": "Rohan Deshmukh",
+      "staffRole": "Certified NABL Phlebotomist",
+      "scheduledAt": "2026-12-27T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 149,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 149,
+        "gatewayFeeInr": 2.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 7.02,
+        "staffNetPayoutInr": 149,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-27T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-12",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-27T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-27T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-13",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "panchakarma",
+      "serviceName": "Panchakarma Therapies",
+      "staffId": "staff-ayur-1",
+      "staffName": "Vaidya Ananya Iyer, BAMS",
+      "staffRole": "Panchakarma & Ayurveda Specialist",
+      "scheduledAt": "2026-12-29T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 499,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 499,
+        "gatewayFeeInr": 9.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 0.02,
+        "staffNetPayoutInr": 499,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-29T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-13",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-29T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-29T15:20:21.973Z"
+    },
+    {
+      "id": "visit-hist-14",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "serviceId": "doctor-visit",
+      "serviceName": "Doctor Visit & Medication",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "scheduledAt": "2026-12-31T15:20:21.973Z",
+      "address": "402 Indiranagar 100 Feet Rd, Bengaluru",
+      "patientCoords": {
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "status": "completed",
+      "amountPaidInr": 249,
+      "patientDebitInr": 5,
+      "staffDebitInr": 5,
+      "settlement": {
+        "grossVisitInr": 249,
+        "gatewayFeeInr": 4.98,
+        "platformCommissionInr": 0,
+        "patientWalletFeeInr": 5,
+        "staffWalletFeeInr": 5,
+        "platformNetProfitInr": 5.02,
+        "staffNetPayoutInr": 249,
+        "settlementStatus": "settled",
+        "settledAt": "2026-12-31T15:20:21.973Z"
+      },
+      "memberDiscountApplied": false,
+      "paymentId": "pay_visit-hist-14",
+      "paymentMethod": "UPI (Grow-Life Pay)",
+      "symptomsNote": "Routine doorstep consultation & care follow-up.",
+      "clinicalSummary": "Completed doorstep care protocol with zero-commission settlement.",
+      "feedback": {
+        "rating": 5,
+        "submittedAt": "2026-12-31T15:20:21.973Z"
+      },
+      "reminderSent": true,
+      "createdAt": "2026-12-31T15:20:21.973Z"
+    }
+  ],
+  "records": [
+    {
+      "id": "rec-101",
+      "patientId": "user-patient-1",
+      "recordType": "Prescription",
+      "title": "Acute Bronchitis & Recovery Protocol",
+      "clinicianName": "Dr. Meera Nair, MD",
+      "createdAt": "2026-11-20T10:30:00.000Z",
+      "algorithm": "aes-256-gcm",
+      "ivHex": "dcf8ac214a5edb5bd1794c4a",
+      "authTagHex": "509b5a5a12ad9e4601ad826a22055a85",
+      "keyFingerprint": "f28360311b0cfa39",
+      "ciphertextPreview": "dvLdUpdllUoRVjCj4nbmZLkiPJ/L…",
+      "ciphertext": "dvLdUpdllUoRVjCj4nbmZLkiPJ/LaIh/bzr3gZHQeGL0rgQUbh1J8u71KBUJa+8oE2JDzZgFOlbzzW9P3eh5Z2kplglfozqjAM3Xx9uZ/VrKf1y1zE8hbvAs6uYZyY9ktiF9WuYWnucbkY62ybMV9DZCfeHqdg909Gv3VWEPKcPZonkV/9FpAGEI32QxvHNL/CGLHzlsiD4BcjmFzmrEZ630TcraWp//baj4oosinwXKtW6iJivAC+YkIPvB6HhKlJSGGUAQKV1jHOXj6hDSP385O1ab4AoLTJktXYzEaAAdWvcSjTxbFWLy+qLoIHPLXIcvQJ0ZQtnLBbf6esOSrfCFOCkZo6b5fq4JEpjgl7QTnB6Wzxrdf8X8DFpOiBS9jk7dMpKPc1Fr3rLU2plTSuIWa8A7UwH1eis8R+moipwJSlI5RC17FbzYkaaIINtnPU2Rc6m6Oe5XN7iIPfxQM1IVODCMAX7GOHHoOZjzRB/whxm7BrCCIee1MFW79iogF7GImOdj/4aiK5fgBQultPLarDvPqYtW4oY3SYKEtORAeIE7Q5SddEL12e6jSfK7p0QUuISKutQbhULTMdD9cRAiteJMqI1F4SeyUwsXGDh0cT1bgue2mgjierfZbl68GA=="
+    },
+    {
+      "id": "rec-102",
+      "patientId": "user-patient-1",
+      "recordType": "Lab Report",
+      "title": "Comprehensive Metabolic & HbA1c Panel",
+      "clinicianName": "Rohan Deshmukh (NABL Phlebotomist)",
+      "createdAt": "2026-11-12T07:45:00.000Z",
+      "algorithm": "aes-256-gcm",
+      "ivHex": "81fdd315effab0923cd508d6",
+      "authTagHex": "6f96a3026965d78936e29a53411015e4",
+      "keyFingerprint": "f28360311b0cfa39",
+      "ciphertextPreview": "c/i9j2nFemu2+T20+caTiFTpiV4s…",
+      "ciphertext": "c/i9j2nFemu2+T20+caTiFTpiV4sHoUBS714mtV6eHReAOuZcixY3nrn5A7f+oRooqFD44R+UbZBTktBTKTfI2RUdpayAd8BaPrq4HrNjUHR9IBcUrzod7afrEcKB938DGORYM54H/7hD7u6nvihFaFkOQPa09+PlM0qxuQs4WDFLj5ngsDBJSDljHRB68UQMu+Vkn+OcsmgKksZgpLfJMT0/WOwP+2xLwtXPa+7+6/U93qOYG1czjtNt/k0HcagfD7T3G7jygGx3UI/8n+nKlHvjexPNZEQpxG4IuF0ph+/E2TsIr6p4y4FZMeCNz2MmX03UDMGD9Ll/jWLV7I4LT8wdmE1YHmKwc3z7Ki1aN/oYP3iGoqQ8Lk/KOP54fODDGH+LD8X4i18Pbu91fKDIv8mCZSw90UjB3dBQT4OqMzAcaQ/BU7NtrNcJcUcevP6KZ4cqfYhwbwZiplYfawFggvh5CjLW5yNaQi2YhNXj8OibkBtRD5uAGNanVnGyizHtAU="
+    },
+    {
+      "id": "rec-103",
+      "patientId": "user-patient-1",
+      "recordType": "Panchakarma Plan",
+      "title": "Vata-Pacifying Kati Basti & Abhyanga Series",
+      "clinicianName": "Vaidya Ananya Iyer, BAMS",
+      "createdAt": "2026-11-05T16:15:00.000Z",
+      "algorithm": "aes-256-gcm",
+      "ivHex": "7e79dece7b33b2161391fd56",
+      "authTagHex": "b92059e149c76ac7348d08268d8aed55",
+      "keyFingerprint": "f28360311b0cfa39",
+      "ciphertextPreview": "eHfzF/Y8Uc5wQa7fbML8xlR1N8dD…",
+      "ciphertext": "eHfzF/Y8Uc5wQa7fbML8xlR1N8dDEfg+6tIzlcXfGSXtjBYhEsM0bFLBT2Nb8SBE9dib1ZApHeTDpJ/w2s4Q2kMK9KKzX5DJkINsPdtbUgyNtwGrYMRjbvQcewSZOyDBmXqhRCoC7kv4R4UWxV2VNB8Jajd9i8d3gAgA/9EkT/O9d5SJrShfhOgPj52x9XDA3XsqOU32aXiYqS676rrCBIUU4N9dZ9I0MPrMJ/gVEYQvtdwZAKTTIzucELp658JmD+JOu+DSCZxstmysxKndSrDfV1MydBNq/B+A/0vqB3buwIaSExhZqfisZHrQIF89Nsvzd21pv6cwfGyarljydXD0XVs+H8sKklZlrQFjFn/YC3eg+/b9X5OmZr7Uy5o9ptgbXpOK0/ffdcSuqSSM/RcrKfxOB4SxTeiCDS5XNVedOzU3OVFEJe7nN+NfLgpklPaei5bE7iYrcyGEyiZcrTRqTXSSTFQB0hudSXQsKYgO/i7l9COP7q6YYayQUsmugt4oqIFIUaw6weSQA6I60YaeguLcrGmw3bBebSNBt5dR1qUrTVSkbDh+5qwQZz2YFBW8zTPWFSytJii/xHm3nKF8kJLG"
+    },
+    {
+      "id": "rec-104",
+      "patientId": "user-patient-1",
+      "familyMemberId": "fam-parent-1",
+      "familyMemberName": "Kamala Sharma",
+      "familyRelationship": "parent",
+      "recordType": "Prescription",
+      "title": "Senior Hypertension & Joint Mobility Follow-Up",
+      "clinicianName": "Dr. Meera Nair, MD",
+      "createdAt": "2026-11-22T09:15:00.000Z",
+      "algorithm": "aes-256-gcm",
+      "ivHex": "c6d67cc3ecae71b483c3606f",
+      "authTagHex": "e2946f5dc375559be7e7770e15c7fe1b",
+      "keyFingerprint": "f28360311b0cfa39",
+      "ciphertextPreview": "pzSDlxCIeaSO0xRbo1F194tRDtM3…",
+      "ciphertext": "pzSDlxCIeaSO0xRbo1F194tRDtM31aUgtwetAxTWV72fhQJ8oU0V91Bzje6EtDUgOjkeMScFz6GvY+lm4kaTOQPgEq2KSDmXcHfySRDzlhfOCyEEleJcEjm6y+XSKNJ0n9d+lH7/R+EVfZe+YSppDU8R2WbTR9QFSf3A3MJD8YAeofokod4qb4vuHQ3w1cwPX1zsDQj9iW6anvlaSxEfuonx00ipT9yo/fG8q6+1s3KjCvk9AyxbFi03t5CCPSYlmlCwGFrtwwdRtJF7AnASbv9lj/5pUVermP28IHbxTqqhCd9SljFnRG1DWcjhaL/C6F5r+zr29h1zTyxn+o7j3nhgbasStR7aPkTra+QClWjpfIuu+jZcuE8I8AU7z24UIsgudIjv2sFoDHpVuiQpY9HMbI1wytGf6vLCJrv4AQWmCdpgj4LP+/v0SgrP37/zrD17zjz2k4Qo8kAXq110Q1JlfbRnlOg8dJ3l84rlblrV7Zm/ykvjuc+CSV7+SRpKXrUWu6brlkxgqRrbrnUeQf7UKoi7ZVH9NJ8Aj/dh57IMAG4UZdsrjX4FYCNkFgZj3e/o1Rr9Ob7qcIWcatAFB5wm"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-001",
+      "timestamp": "2026-11-20T10:31:00.000Z",
+      "actorId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "action": "RECORD_ENCRYPT_CREATE",
+      "targetId": "rec-101",
+      "outcome": "allowed",
+      "detail": "AES-256-GCM encrypted prescription sealed and indexed."
+    },
+    {
+      "id": "aud-002",
+      "timestamp": "2026-11-22T12:05:00.000Z",
+      "actorId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "action": "RECORD_DECRYPT_READ",
+      "targetId": "rec-102",
+      "outcome": "allowed",
+      "detail": "Patient authenticated via OTP session decrypted lab report."
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "roomId": "user-patient-1_staff-doc-1",
+      "senderId": "staff-doc-1",
+      "senderName": "Dr. Meera Nair, MD",
+      "senderRole": "staff",
+      "text": "Hello Aarav, I am on 12th Main Road and will reach your home in about 9 minutes with the starter medication kit.",
+      "createdAt": "2027-01-01T15:08:21.964Z"
+    },
+    {
+      "id": "msg-2",
+      "roomId": "user-patient-1_staff-doc-1",
+      "senderId": "user-patient-1",
+      "senderName": "Aarav Sharma",
+      "senderRole": "patient",
+      "text": "Thank you Dr. Meera! Security gate code is 402B. Please let me know if you need water or a thermometer ready.",
+      "createdAt": "2027-01-01T15:12:21.964Z"
+    },
+    {
+      "id": "msg-3",
+      "roomId": "user-patient-1_staff-doc-1",
+      "senderId": "staff-doc-1",
+      "senderName": "Dr. Meera Nair, MD",
+      "senderRole": "staff",
+      "text": "I carry a calibrated digital thermometer, pulse oximeter, and sterile diagnostic kit. See you shortly.",
+      "createdAt": "2027-01-01T15:15:21.964Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-patient-1",
+      "title": "Dr. Meera Nair is 9 mins away",
+      "body": "Your Doctor Visit & Medication session is en route to 402 Indiranagar.",
+      "category": "tracking",
+      "createdAt": "2027-01-01T15:14:21.964Z",
+      "read": false,
+      "visitId": "visit-1001"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-patient-1",
+      "title": "Appointment Reminder: Lab Test Tomorrow",
+      "body": "Fasting sample collection with Rohan Deshmukh (NABL Verified) is scheduled.",
+      "category": "reminder",
+      "createdAt": "2027-01-01T14:35:21.964Z",
+      "read": false,
+      "visitId": "visit-1002"
+    }
+  ],
+  "paymentOrders": [],
+  "walletTransactions": [
+    {
+      "id": "wtx-seed-1",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-1001)",
+      "visitId": "visit-1001",
+      "createdAt": "2026-11-28T06:30:00.000Z"
+    },
+    {
+      "id": "wtx-seed-2",
+      "userId": "user-staff-1",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-1001)",
+      "visitId": "visit-1001",
+      "createdAt": "2026-11-28T06:30:00.000Z"
+    },
+    {
+      "id": "wtx-seed-3",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 49,
+      "category": "monthly_recharge",
+      "description": "Monthly APK Recharge — Grow-Life Care Pass (30 days)",
+      "createdAt": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "id": "wtx-seed-4",
+      "userId": "user-staff-1",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 49,
+      "category": "monthly_recharge",
+      "description": "Monthly APK Recharge — Clinician Portal (30 days)",
+      "createdAt": "2026-11-18T09:00:00.000Z"
+    },
+    {
+      "id": "wtx-visit-hist-01-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-hist-01)",
+      "visitId": "visit-hist-01",
+      "createdAt": "2026-12-04T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-01-s",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-hist-01)",
+      "visitId": "visit-hist-01",
+      "createdAt": "2026-12-04T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-02-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Lab Test (Home Collection) (visit-hist-02)",
+      "visitId": "visit-hist-02",
+      "createdAt": "2026-12-06T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-02-s",
+      "staffId": "staff-lab-1",
+      "actorName": "Rohan Deshmukh",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Lab Test (Home Collection) (visit-hist-02)",
+      "visitId": "visit-hist-02",
+      "createdAt": "2026-12-06T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-03-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Nursing Care (visit-hist-03)",
+      "visitId": "visit-hist-03",
+      "createdAt": "2026-12-08T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-03-s",
+      "staffId": "staff-nurse-1",
+      "actorName": "Kavya Menon, B.Sc Nursing",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Nursing Care (visit-hist-03)",
+      "visitId": "visit-hist-03",
+      "createdAt": "2026-12-08T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-04-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Physiotherapy (visit-hist-04)",
+      "visitId": "visit-hist-04",
+      "createdAt": "2026-12-10T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-04-s",
+      "staffId": "staff-physio-1",
+      "actorName": "Dr. Siddharth Rao, MPT",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Physiotherapy (visit-hist-04)",
+      "visitId": "visit-hist-04",
+      "createdAt": "2026-12-10T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-05-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-hist-05)",
+      "visitId": "visit-hist-05",
+      "createdAt": "2026-12-12T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-05-s",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-hist-05)",
+      "visitId": "visit-hist-05",
+      "createdAt": "2026-12-12T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-06-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Panchakarma Therapies (visit-hist-06)",
+      "visitId": "visit-hist-06",
+      "createdAt": "2026-12-14T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-06-s",
+      "staffId": "staff-ayur-1",
+      "actorName": "Vaidya Ananya Iyer, BAMS",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Panchakarma Therapies (visit-hist-06)",
+      "visitId": "visit-hist-06",
+      "createdAt": "2026-12-14T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-07-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Lab Test (Home Collection) (visit-hist-07)",
+      "visitId": "visit-hist-07",
+      "createdAt": "2026-12-16T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-07-s",
+      "staffId": "staff-lab-1",
+      "actorName": "Rohan Deshmukh",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Lab Test (Home Collection) (visit-hist-07)",
+      "visitId": "visit-hist-07",
+      "createdAt": "2026-12-16T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-08-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-hist-08)",
+      "visitId": "visit-hist-08",
+      "createdAt": "2026-12-18T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-08-s",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-hist-08)",
+      "visitId": "visit-hist-08",
+      "createdAt": "2026-12-18T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-09-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Nursing Care (visit-hist-09)",
+      "visitId": "visit-hist-09",
+      "createdAt": "2026-12-21T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-09-s",
+      "staffId": "staff-nurse-1",
+      "actorName": "Kavya Menon, B.Sc Nursing",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Nursing Care (visit-hist-09)",
+      "visitId": "visit-hist-09",
+      "createdAt": "2026-12-21T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-10-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Physiotherapy (visit-hist-10)",
+      "visitId": "visit-hist-10",
+      "createdAt": "2026-12-23T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-10-s",
+      "staffId": "staff-physio-1",
+      "actorName": "Dr. Siddharth Rao, MPT",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Physiotherapy (visit-hist-10)",
+      "visitId": "visit-hist-10",
+      "createdAt": "2026-12-23T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-11-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-hist-11)",
+      "visitId": "visit-hist-11",
+      "createdAt": "2026-12-25T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-11-s",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-hist-11)",
+      "visitId": "visit-hist-11",
+      "createdAt": "2026-12-25T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-12-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Lab Test (Home Collection) (visit-hist-12)",
+      "visitId": "visit-hist-12",
+      "createdAt": "2026-12-27T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-12-s",
+      "staffId": "staff-lab-1",
+      "actorName": "Rohan Deshmukh",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Lab Test (Home Collection) (visit-hist-12)",
+      "visitId": "visit-hist-12",
+      "createdAt": "2026-12-27T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-13-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Panchakarma Therapies (visit-hist-13)",
+      "visitId": "visit-hist-13",
+      "createdAt": "2026-12-29T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-13-s",
+      "staffId": "staff-ayur-1",
+      "actorName": "Vaidya Ananya Iyer, BAMS",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Panchakarma Therapies (visit-hist-13)",
+      "visitId": "visit-hist-13",
+      "createdAt": "2026-12-29T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-14-p",
+      "userId": "user-patient-1",
+      "actorName": "Aarav Sharma",
+      "actorRole": "patient",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_patient",
+      "description": "₹5 Patient service fee — Doctor Visit & Medication (visit-hist-14)",
+      "visitId": "visit-hist-14",
+      "createdAt": "2026-12-31T15:20:21.973Z"
+    },
+    {
+      "id": "wtx-visit-hist-14-s",
+      "staffId": "staff-doc-1",
+      "actorName": "Dr. Meera Nair, MD",
+      "actorRole": "staff",
+      "type": "debit",
+      "amountInr": 5,
+      "category": "service_debit_staff",
+      "description": "₹5 Service staff dispatch fee — Doctor Visit & Medication (visit-hist-14)",
+      "visitId": "visit-hist-14",
+      "createdAt": "2026-12-31T15:20:21.973Z"
+    }
+  ],
+  "dailySettlementMeta": {
+    "autoBatchEnabled": true,
+    "lastRunAt": null,
+    "disbursedVisitIds": [
+      "visit-hist-01",
+      "visit-hist-02",
+      "visit-hist-03",
+      "visit-hist-04",
+      "visit-hist-05",
+      "visit-hist-06",
+      "visit-hist-07",
+      "visit-hist-08",
+      "visit-hist-09",
+      "visit-hist-10",
+      "visit-hist-11",
+      "visit-hist-12",
+      "visit-hist-13",
+      "visit-hist-14"
+    ],
+    "disbursedTotalTodayInr": 0,
+    "lastBatchDate": "2027-01-01"
+  },
+  "reviewReels": [
+    {
+      "id": "reel-edu-201",
+      "patientId": "user-staff-1",
+      "patientName": "Dr. Meera Nair, MD",
+      "authorId": "user-staff-1",
+      "authorName": "Dr. Meera Nair, MD",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician · Educational Video",
+      "serviceName": "Medical Education",
+      "contentType": "educational_video",
+      "topicTag": "Medical Education",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "How to read SpO2 & home blood pressure accurately in 60 seconds",
+      "caption": "Always rest quietly for 5 minutes before checking BP, keep the cuff at heart level, and warm cold fingertips before clamping the pulse oximeter.",
+      "clinicalKeyTakeaway": "Resting cuff at heart level avoids false high readings by 8–12 mmHg.",
+      "durationSec": 52,
+      "coverImageUrl": "/src/assets/images/doctor_vitals_education_1796134549116.jpg",
+      "likesCount": 118,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [
+        "user-patient-1"
+      ],
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": "reel-fit-202",
+      "patientId": "staff-physio-1",
+      "patientName": "Dr. Siddharth Rao, MPT",
+      "authorId": "staff-physio-1",
+      "authorName": "Dr. Siddharth Rao, MPT",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/physio_specialist_portrait_1795966767893.jpg",
+      "staffId": "staff-physio-1",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist · Fitness Reel",
+      "serviceName": "Fitness & Mobility",
+      "contentType": "fitness_reel",
+      "topicTag": "Fitness & Mobility",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "3 seated shoulder & posture mobility drills for desk recovery",
+      "caption": "Spend 4 minutes every afternoon opening tight pectoral fascia and stabilizing your scapulae—gentle pain-free range beats forceful stretching.",
+      "clinicalKeyTakeaway": "Perform 10 slow overhead wall-slides without shrugging upper traps.",
+      "durationSec": 44,
+      "coverImageUrl": "/src/assets/images/fitness_mobility_physio_1796134548550.jpg",
+      "likesCount": 94,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [
+        "user-patient-1"
+      ],
+      "createdAt": "2026-11-28T16:30:00.000Z"
+    },
+    {
+      "id": "reel-heal-203",
+      "patientId": "staff-ayur-1",
+      "patientName": "Vaidya Ananya Iyer, BAMS",
+      "authorId": "staff-ayur-1",
+      "authorName": "Vaidya Ananya Iyer, BAMS",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "staffId": "staff-ayur-1",
+      "staffName": "Vaidya Ananya Iyer, BAMS",
+      "staffRole": "Ayurveda & Mind-Body Healing · Educational Video",
+      "serviceName": "Healing & Recovery",
+      "contentType": "educational_video",
+      "topicTag": "Ayurveda & Mind",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Morning 4-7-8 diaphragmatic breathing to calm post-viral fatigue",
+      "caption": "Slow nasal exhalations activate parasympathetic vagal tone, lower resting heart rate, and support deeper restorative sleep during recovery.",
+      "clinicalKeyTakeaway": "5 minutes of gentle Pranayama lowers perceived stress without strain.",
+      "durationSec": 48,
+      "coverImageUrl": "/src/assets/images/healing_breathing_wellness_1796134548784.jpg",
+      "likesCount": 83,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-28T07:15:00.000Z"
+    },
+    {
+      "id": "reel-edu-204",
+      "patientId": "staff-nurse-1",
+      "patientName": "Kavya Menon, B.Sc Nursing",
+      "authorId": "staff-nurse-1",
+      "authorName": "Kavya Menon, B.Sc Nursing",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/nurse_care_portrait_1795966766916.jpg",
+      "staffId": "staff-nurse-1",
+      "staffName": "Kavya Menon, B.Sc Nursing",
+      "staffRole": "Critical Home-Care Nurse · Recovery Guide",
+      "serviceName": "Healing & Recovery",
+      "contentType": "educational_video",
+      "topicTag": "Healing & Recovery",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Safe post-surgery first walk at home: balance, hydration & pacing",
+      "caption": "Never rush upright—sit at the bedside for 60 seconds, hydrate first, wear non-slip footwear, and let your caregiver steady from the stronger side.",
+      "clinicalKeyTakeaway": "Orthostatic check (60-sec edge sit) prevents post-op dizziness.",
+      "durationSec": 41,
+      "coverImageUrl": "/src/assets/images/postop_recovery_walk_1796134548842.jpg",
+      "likesCount": 76,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-27T11:10:00.000Z"
+    },
+    {
+      "id": "reel-101",
+      "visitId": "visit-0998",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "authorId": "user-patient-1",
+      "authorName": "Aarav Sharma",
+      "authorRole": "patient",
+      "staffId": "staff-physio-1",
+      "staffName": "Dr. Siddharth Rao, MPT",
+      "staffRole": "Orthopedic Physiotherapist",
+      "serviceName": "Physiotherapy",
+      "contentType": "patient_review",
+      "topicTag": "Patient Story",
+      "rating": 5,
+      "title": "Rotator cuff mobility restored in 45 mins",
+      "caption": "Dr. Siddharth brought portable TENS and guided scapular drills right to our living room. Pain dropped immediately and 4-digit wallet safety lock worked smoothly.",
+      "durationSec": 28,
+      "coverImageUrl": "/src/assets/images/service_physiotherapy_1795882004843.jpg",
+      "likesCount": 42,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-23T09:15:00.000Z"
+    },
+    {
+      "id": "reel-102",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "authorId": "user-patient-1",
+      "authorName": "Aarav Sharma",
+      "authorRole": "patient",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "staffRole": "Senior General Physician",
+      "serviceName": "Doctor Visit & Medication",
+      "contentType": "patient_review",
+      "topicTag": "Patient Story",
+      "rating": 5,
+      "title": "18-minute arrival with full starter medication pack",
+      "caption": "Tracked Dr. Meera live on the map like a ride app. She arrived with nebulizer + Rx and followed up on a 4-minute ₹25/min MD video call the next morning.",
+      "durationSec": 34,
+      "coverImageUrl": "/src/assets/images/grow_life_hero_care_1795882004620.jpg",
+      "likesCount": 68,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-26T11:40:00.000Z"
+    },
+    {
+      "id": "reel-103",
+      "visitId": "visit-0994",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "authorId": "user-patient-1",
+      "authorName": "Aarav Sharma",
+      "authorRole": "patient",
+      "staffId": "staff-ayur-1",
+      "staffName": "Vaidya Ananya Iyer, BAMS",
+      "staffRole": "Panchakarma & Ayurveda Specialist",
+      "serviceName": "Panchakarma Therapies",
+      "contentType": "patient_review",
+      "topicTag": "Ayurveda & Mind",
+      "rating": 5,
+      "title": "Warm Kati Basti therapy for lower-back recovery",
+      "caption": "Zero clinic travel, hygienic portable steam setup, and warm herbal Taila protocol. Worth every rupee on the ₹49/mo Care Pass.",
+      "durationSec": 31,
+      "coverImageUrl": "/src/assets/images/service_panchakarma_1795882004954.jpg",
+      "likesCount": 39,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-16T18:20:00.000Z"
+    },
+    {
+      "id": "reel-104",
+      "patientId": "user-patient-1",
+      "patientName": "Karthik Reddy",
+      "authorId": "user-patient-1",
+      "authorName": "Karthik Reddy",
+      "authorRole": "patient",
+      "staffId": "staff-lab-1",
+      "staffName": "Rohan Deshmukh",
+      "staffRole": "Certified NABL Phlebotomist",
+      "serviceName": "Lab Test (Home Collection)",
+      "contentType": "patient_review",
+      "topicTag": "Patient Story",
+      "rating": 4,
+      "title": "7:15 AM fasting blood draw & cold-chain scan",
+      "caption": "Painless collection with barcode scan and encrypted AES-256 report inside the Health Vault before 4 PM.",
+      "durationSec": 22,
+      "coverImageUrl": "/src/assets/images/service_lab_diagnostics_1795882005488.jpg",
+      "likesCount": 27,
+      "sharesCount": 9,
+      "likedByUserIds": [],
+      "createdAt": "2026-11-21T10:05:00.000Z"
+    },
+    {
+      "id": "reel-story-205",
+      "patientId": "user-patient-1",
+      "patientName": "Ananya Deshpande",
+      "authorId": "user-patient-1",
+      "authorName": "Ananya Deshpande",
+      "authorRole": "patient",
+      "staffId": "staff-psych-1",
+      "staffName": "Dr. Kavita Iyer, M.Phil (RCI)",
+      "staffRole": "Clinical Psychologist & CBT Specialist",
+      "serviceName": "Psychology Therapies",
+      "contentType": "patient_review",
+      "topicTag": "Patient Story",
+      "recoveryOutcome": "Sleep & post-viral anxiety restored in 3 CBT-I sessions",
+      "rating": 5,
+      "title": "How CBT-I psychology sessions helped me recover after weeks of sleeplessness",
+      "caption": "After recovering physically from pneumonia, I still woke up anxious at 3 AM. Three calm CBT-I sessions with Dr. Kavita reset my sleep schedule without dependency.",
+      "durationSec": 36,
+      "coverImageUrl": "/src/assets/images/healing_breathing_wellness_1796134548784.jpg",
+      "likesCount": 54,
+      "sharesCount": 19,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-11-30T08:15:00.000Z"
+    },
+    {
+      "id": "reel-peds-206",
+      "patientId": "staff-pedia-1",
+      "patientName": "Dr. Rohini Deshmukh, MD",
+      "authorId": "staff-pedia-1",
+      "authorName": "Dr. Rohini Deshmukh, MD",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "staffId": "staff-pedia-1",
+      "staffName": "Dr. Rohini Deshmukh, MD",
+      "staffRole": "Senior Pediatrician · Child Care Guide",
+      "serviceName": "Pediatric Home Care",
+      "contentType": "educational_video",
+      "topicTag": "Medical Education",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Child fever checklist: 4 hydration & temperature signs every parent should track",
+      "caption": "Count wet diapers or urine output every 6 hours, offer small ORS sips every 10 minutes, and keep cotton clothing light instead of heavy blankets during fever spikes.",
+      "clinicalKeyTakeaway": "Alert your pediatrician if fever persists beyond 72 hours or child looks lethargic.",
+      "durationSec": 46,
+      "coverImageUrl": "/src/assets/images/banner_doorstep_doctor_1797330278007.jpg",
+      "likesCount": 108,
+      "sharesCount": 31,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-11-30T14:20:00.000Z"
+    },
+    {
+      "id": "reel-dental-207",
+      "patientId": "staff-dental-1",
+      "patientName": "Dr. Karanveer Singh, BDS",
+      "authorId": "staff-dental-1",
+      "authorName": "Dr. Karanveer Singh, BDS",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/fresh_care_dental_health_1797331426656.jpg",
+      "staffId": "staff-dental-1",
+      "staffName": "Dr. Karanveer Singh, BDS",
+      "staffRole": "Dental Surgeon · Oral Pain Triage",
+      "serviceName": "Dental Health & Oral Care",
+      "contentType": "educational_video",
+      "topicTag": "Medical Education",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Sudden night toothache? Safe 3-step first aid before your dentist arrives",
+      "caption": "Rinse gently with warm saline water, use a cold compress on the outer cheek for 10 minutes, and never press aspirin directly onto swollen gums.",
+      "clinicalKeyTakeaway": "Warm salt-water rinse + outer cold compress lowers acute gum swelling safely.",
+      "durationSec": 39,
+      "coverImageUrl": "/src/assets/images/banner_dental_care_1797331427168.jpg",
+      "likesCount": 72,
+      "sharesCount": 16,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-12-01T09:10:00.000Z"
+    },
+    {
+      "id": "reel-nutri-208",
+      "patientId": "staff-ayur-2",
+      "patientName": "Dr. Raghavendra Joshi, BAMS",
+      "authorId": "staff-ayur-2",
+      "authorName": "Dr. Raghavendra Joshi, BAMS",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/service_panchakarma_1795882004954.jpg",
+      "staffId": "staff-ayur-2",
+      "staffName": "Dr. Raghavendra Joshi, BAMS",
+      "staffRole": "Ayurveda & Metabolic Recovery",
+      "serviceName": "Nutrition & Wellness",
+      "contentType": "educational_video",
+      "topicTag": "Nutrition & Wellness",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "3 warm recovery meals that rebuild strength after viral fever & antibiotics",
+      "caption": "Pair soft moong khichdi with roasted jeera, steamed pumpkin soup, and pomegranate seeds to restore gut microbiome gently without acidity.",
+      "clinicalKeyTakeaway": "Warm spiced protein bowls digest twice as easily during post-fever fatigue.",
+      "durationSec": 45,
+      "coverImageUrl": "/src/assets/images/medical_nutrition_healing_1796134548384.jpg",
+      "likesCount": 91,
+      "sharesCount": 28,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "id": "reel-amb-209",
+      "patientId": "staff-amb-1",
+      "patientName": "Vikram Rathore · Rapid ALS Ambulance",
+      "authorId": "staff-amb-1",
+      "authorName": "Vikram Rathore · Rapid ALS Ambulance",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/fresh_care_ambulance_service_1797331427926.jpg",
+      "staffId": "staff-amb-1",
+      "staffName": "Vikram Rathore · Rapid ALS Ambulance",
+      "staffRole": "Certified ALS EMT · Golden Hour Triage",
+      "serviceName": "Emergency Ambulance Care",
+      "contentType": "educational_video",
+      "topicTag": "Healing & Recovery",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Inside an ALS ICU Ambulance: 3 emergency checks that save golden-hour minutes",
+      "caption": "Keep your Emergency Medical ID QR updated with blood group and allergies, unlock main gate access, and note exact onset time of chest pain or breathlessness.",
+      "clinicalKeyTakeaway": "Saved Medical ID QR gives EMT crews allergies & blood group on arrival.",
+      "durationSec": 50,
+      "coverImageUrl": "/src/assets/images/banner_ambulance_dispatch_1797331426987.jpg",
+      "likesCount": 115,
+      "sharesCount": 44,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-12-02T07:30:00.000Z"
+    },
+    {
+      "id": "reel-gyne-210",
+      "patientId": "staff-gyne-1",
+      "patientName": "Dr. Kavita Subramanian, MS",
+      "authorId": "staff-gyne-1",
+      "authorName": "Dr. Kavita Subramanian, MS",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/doctor_vitals_education_1796134549116.jpg",
+      "staffId": "staff-gyne-1",
+      "staffName": "Dr. Kavita Subramanian, MS",
+      "staffRole": "Senior OB-GYN · Maternal Wellness",
+      "serviceName": "Maternal & Hormonal Care",
+      "contentType": "fitness_reel",
+      "topicTag": "Fitness & Mobility",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "Gentle pelvic-floor & ankle circulation flow for postnatal & desk wellness",
+      "caption": "Combine slow ankle circles with seated pelvic tilts for 5 minutes twice daily to ease lower-back pressure and improve leg circulation safely at home.",
+      "clinicalKeyTakeaway": "Exhale gently during pelvic engagement—never hold your breath.",
+      "durationSec": 38,
+      "coverImageUrl": "/src/assets/images/bond_elders_family_warmth_1796844883097.jpg",
+      "likesCount": 88,
+      "sharesCount": 24,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-12-02T11:20:00.000Z"
+    },
+    {
+      "id": "reel-mind-211",
+      "patientId": "staff-psych-1",
+      "patientName": "Dr. Kavita Iyer, M.Phil (RCI)",
+      "authorId": "staff-psych-1",
+      "authorName": "Dr. Kavita Iyer, M.Phil (RCI)",
+      "authorRole": "staff",
+      "authorAvatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "staffId": "staff-psych-1",
+      "staffName": "Dr. Kavita Iyer, M.Phil (RCI)",
+      "staffRole": "Clinical Psychologist · CBT-I Guide",
+      "serviceName": "Psychology Therapies",
+      "contentType": "educational_video",
+      "topicTag": "Ayurveda & Mind",
+      "mediaType": "image",
+      "rating": 5,
+      "title": "5-4-3-2-1 sensory grounding technique for evening racing thoughts",
+      "caption": "Name 5 calm things you see, 4 textures you feel, and 3 gentle sounds before lights-out—helps shift your brain from alert mode back into restful sleep.",
+      "clinicalKeyTakeaway": "Pair grounding with dim warm lights 45 minutes before bed.",
+      "durationSec": 40,
+      "coverImageUrl": "/src/assets/images/fresh_care_psychology_1797251002539.jpg",
+      "likesCount": 103,
+      "sharesCount": 37,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "createdAt": "2026-12-02T20:15:00.000Z"
+    }
+  ],
+  "socialPosts": [
+    {
+      "id": "post-301",
+      "authorId": "user-staff-1",
+      "authorName": "Dr. Meera Nair, MD",
+      "authorRole": "staff",
+      "authorTitle": "Senior General Physician · MD Internal Medicine",
+      "authorAvatarUrl": "/src/assets/images/doctor_allopathic_portrait_1795966764478.jpg",
+      "staffId": "staff-doc-1",
+      "verifiedClinician": true,
+      "postType": "educational_video",
+      "topic": "Medical Education",
+      "locationLabel": "Koramangala Clinical Hub · Bengaluru",
+      "title": "Home Vitals Checklist: Why cuff position changes your BP reading",
+      "caption": "Seeing many patients track morning blood pressure right after climbing stairs or holding their arm low. Sit upright with back support, feet flat on the floor, and take two readings 2 minutes apart for an accurate log we can review on your video consult.",
+      "clinicalTip": "Log morning & evening BP in your Health Vault for 5 days before adjusting medication.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/doctor_vitals_education_1796134549116.jpg",
+      "durationSec": 52,
+      "tags": [
+        "HomeVitals",
+        "HeartHealth",
+        "DoctorTip"
+      ],
+      "likesCount": 146,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [
+        "user-patient-1"
+      ],
+      "comments": [
+        {
+          "id": "cmt-1",
+          "authorId": "user-patient-1",
+          "authorName": "Aarav Sharma",
+          "authorRole": "patient",
+          "text": "Resting 5 mins before checking dropped my morning reading by 10 points—super helpful guide!",
+          "createdAt": "2026-11-29T10:15:00.000Z"
+        },
+        {
+          "id": "cmt-2",
+          "authorId": "staff-nurse-1",
+          "authorName": "Kavya Menon, B.Sc Nursing",
+          "authorRole": "staff",
+          "text": "We always repeat a second check during home nursing visits too—great clarity Doctor!",
+          "createdAt": "2026-11-29T11:02:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-29T09:10:00.000Z"
+    },
+    {
+      "id": "post-302",
+      "authorId": "staff-physio-1",
+      "authorName": "Dr. Siddharth Rao, MPT",
+      "authorRole": "staff",
+      "authorTitle": "Orthopedic & Neuro Physiotherapist",
+      "authorAvatarUrl": "/src/assets/images/physio_specialist_portrait_1795966767893.jpg",
+      "staffId": "staff-physio-1",
+      "verifiedClinician": true,
+      "postType": "fitness_healing_reel",
+      "topic": "Fitness & Mobility",
+      "locationLabel": "Indiranagar Rehab Studio",
+      "title": "5-Minute Shoulder & Upper-Back Mobility Routine Between Work Calls",
+      "caption": "Stiff neck or rounded shoulders after long laptop hours? Pair seated thoracic extensions with slow overhead arm raises—keep ribs stacked and breathe steadily through each rep.",
+      "clinicalTip": "Stop at mild stretch tension; sharp pinching pain means reduce range and consult.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/fitness_mobility_physio_1796134548550.jpg",
+      "durationSec": 44,
+      "tags": [
+        "PhysioFitness",
+        "PostureReset",
+        "PainFreeMovement"
+      ],
+      "likesCount": 129,
+      "likedByUserIds": [
+        "user-patient-1"
+      ],
+      "bookmarkedByUserIds": [],
+      "comments": [
+        {
+          "id": "cmt-3",
+          "authorId": "user-patient-1",
+          "authorName": "Aarav Sharma",
+          "authorRole": "patient",
+          "text": "Doing these seated drills every 2 hours helped my right shoulder tightness.",
+          "createdAt": "2026-11-28T18:10:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-28T16:45:00.000Z"
+    },
+    {
+      "id": "post-303",
+      "authorId": "staff-ayur-1",
+      "authorName": "Vaidya Ananya Iyer, BAMS",
+      "authorRole": "staff",
+      "authorTitle": "Ayurveda & Mind-Body Healing Specialist",
+      "authorAvatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "staffId": "staff-ayur-1",
+      "verifiedClinician": true,
+      "postType": "photo_post",
+      "topic": "Nutrition & Wellness",
+      "locationLabel": "Jayanagar Holistic Clinic",
+      "title": "Warm Anti-Inflammatory Recovery Bowl for Gut & Joint Healing",
+      "caption": "During illness recovery, light digestible warmth heals faster than cold raw salads. Mung dal simmered with turmeric & cumin, steamed greens, sprouted quinoa, pomegranate, and fresh ginger-cinnamon infusion soothe inflammation gently.",
+      "clinicalTip": "Sip warm ginger-tulsi water 20 minutes after meals to aid absorption without heaviness.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/medical_nutrition_healing_1796134548384.jpg",
+      "tags": [
+        "HealingNutrition",
+        "AyurvedaDiet",
+        "GutRecovery"
+      ],
+      "likesCount": 162,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [
+        "user-patient-1"
+      ],
+      "comments": [],
+      "createdAt": "2026-11-28T08:30:00.000Z"
+    },
+    {
+      "id": "post-304",
+      "authorId": "staff-ayur-1",
+      "authorName": "Vaidya Ananya Iyer, BAMS",
+      "authorRole": "staff",
+      "authorTitle": "Ayurveda & Pranayama Wellness Guide",
+      "authorAvatarUrl": "/src/assets/images/doctor_ayurveda_portrait_1795966765856.jpg",
+      "staffId": "staff-ayur-1",
+      "verifiedClinician": true,
+      "postType": "fitness_healing_reel",
+      "topic": "Ayurveda & Mind",
+      "locationLabel": "Morning Sunlight Series",
+      "title": "10-Minute Morning Sunlight Breathwork for Autonomic Nervous System Balance",
+      "caption": "Before checking phone alerts, sit near natural morning light for 6 rounds of unhurried diaphragmatic breathing. Supports lower cortisol, steadier blood pressure, and calmer daily focus.",
+      "clinicalTip": "Keep shoulders relaxed and extend exhale 2 seconds longer than inhale.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/healing_breathing_wellness_1796134548784.jpg",
+      "durationSec": 48,
+      "tags": [
+        "Breathwork",
+        "MindBodyHealing",
+        "MorningRoutine"
+      ],
+      "likesCount": 112,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "comments": [],
+      "createdAt": "2026-11-27T07:05:00.000Z"
+    },
+    {
+      "id": "post-305",
+      "authorId": "staff-nurse-1",
+      "authorName": "Kavya Menon, B.Sc Nursing",
+      "authorRole": "staff",
+      "authorTitle": "Critical Home-Care & Post-Op Nurse",
+      "authorAvatarUrl": "/src/assets/images/nurse_care_portrait_1795966766916.jpg",
+      "staffId": "staff-nurse-1",
+      "verifiedClinician": true,
+      "postType": "educational_video",
+      "topic": "Healing & Recovery",
+      "locationLabel": "Home Recovery Care · Bengaluru",
+      "title": "Post-Surgery Mobility Checklist for Families Caring at Home",
+      "caption": "Clear hallways, bright morning light, proper walker height aligned to wrist crease, and steady encouragement turn anxious first steps into confident daily milestones. Available in 12-hr & 24-hr full nursing shifts.",
+      "clinicalTip": "Always verify wound dressing dryness before and after gentle hallway ambulation.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/postop_recovery_walk_1796134548842.jpg",
+      "durationSec": 41,
+      "tags": [
+        "PostOpCare",
+        "HomeNursing",
+        "SeniorMobility"
+      ],
+      "likesCount": 98,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "comments": [],
+      "createdAt": "2026-11-26T15:20:00.000Z"
+    },
+    {
+      "id": "post-306",
+      "authorId": "staff-lab-1",
+      "authorName": "Rohan Deshmukh",
+      "authorRole": "staff",
+      "authorTitle": "Certified NABL Phlebotomist · Metabolic Health",
+      "staffId": "staff-lab-1",
+      "verifiedClinician": true,
+      "postType": "photo_post",
+      "topic": "Medical Education",
+      "locationLabel": "NABL Cold-Chain Diagnostics",
+      "title": "Water vs Tea Before Fasting Blood Tests: What Actually Breaks a Fast?",
+      "caption": "Plain water is strongly encouraged before morning fasting glucose and lipid panels—hydration keeps veins plump for a single painless draw. Avoid milk tea, black coffee, and fruit juice for 10–12 hours prior.",
+      "clinicalTip": "Drink 250ml plain water 30 minutes before your 7 AM doorstep collection.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/service_lab_diagnostics_1795882005488.jpg",
+      "tags": [
+        "BloodTestPrep",
+        "PreventiveHealth",
+        "MetabolicCare"
+      ],
+      "likesCount": 87,
+      "sharesCount": 22,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "comments": [],
+      "createdAt": "2026-11-25T06:45:00.000Z"
+    },
+    {
+      "id": "post-307",
+      "authorId": "user-patient-1",
+      "authorName": "Aarav Sharma",
+      "authorRole": "patient",
+      "authorTitle": "Grow-Life Patient Recovery Story",
+      "staffId": "staff-doc-1",
+      "verifiedClinician": false,
+      "postType": "photo_post",
+      "topic": "Patient Story",
+      "locationLabel": "Indiranagar · Bengaluru",
+      "recoveryOutcome": "Recovered from Viral Bronchitis & High Fever in 8 Days",
+      "title": "From 102°F fever and breathlessness to full morning walks in 8 days",
+      "caption": "Booked Dr. Meera Nair at home when my chest congestion spiked. Immediate pulse-ox & nebulization check, clear medicine reminders in the Health Vault, and warm ginger fluids helped me bounce back safely without an ER rush.",
+      "clinicalTip": "Track SpO2 twice daily and complete the full prescribed course even after fever settles.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/postop_recovery_walk_1796134548842.jpg",
+      "tags": [
+        "PatientRecovery",
+        "ViralRecovery",
+        "HomeCareSuccess"
+      ],
+      "likesCount": 134,
+      "sharesCount": 38,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [
+        "user-patient-1"
+      ],
+      "comments": [
+        {
+          "id": "cmt-4",
+          "authorId": "user-staff-1",
+          "authorName": "Dr. Meera Nair, MD",
+          "authorRole": "staff",
+          "text": "So glad to see your steady 99% SpO2 on morning walks now, Aarav! Keep pacing hydration well.",
+          "createdAt": "2026-11-30T11:20:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-30T10:05:00.000Z"
+    },
+    {
+      "id": "post-308",
+      "authorId": "user-patient-2",
+      "authorName": "Meenakshi Sundaram",
+      "authorRole": "patient",
+      "authorTitle": "Grow-Life Patient Recovery Story",
+      "staffId": "staff-psych-1",
+      "verifiedClinician": false,
+      "postType": "photo_post",
+      "topic": "Patient Story",
+      "locationLabel": "Jayanagar · Bengaluru",
+      "recoveryOutcome": "Post-Surgery Anxiety & Sleep Recovered in 14 Days",
+      "title": "Combining physiotherapy and CBT psychology therapy got me walking pain-free again",
+      "caption": "After my meniscus repair I was terrified to put weight on my knee and barely slept. Dr. Siddharth guided safe steps while Dr. Kavita Iyer coached CBT relaxation—two weeks later I climbed stairs calmly.",
+      "clinicalTip": "Pairing physical rehab with gentle breath grounding eases post-surgery fear of movement.",
+      "mediaType": "image",
+      "mediaUrl": "/src/assets/images/healing_breathing_wellness_1796134548784.jpg",
+      "tags": [
+        "RecoveryJourney",
+        "PsychologyCBT",
+        "KneeRehab"
+      ],
+      "likesCount": 118,
+      "sharesCount": 29,
+      "likedByUserIds": [],
+      "bookmarkedByUserIds": [],
+      "comments": [],
+      "createdAt": "2026-11-29T16:40:00.000Z"
+    }
+  ],
+  "communityFollows": [
+    {
+      "followerKey": "user-patient-1",
+      "targetKey": "user-staff-1",
+      "createdAt": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "followerKey": "user-patient-1",
+      "targetKey": "staff-physio-1",
+      "createdAt": "2026-11-28T09:05:00.000Z"
+    },
+    {
+      "followerKey": "user-patient-1",
+      "targetKey": "staff-ayur-1",
+      "createdAt": "2026-11-28T09:10:00.000Z"
+    },
+    {
+      "followerKey": "user-patient-1",
+      "targetKey": "user-staff-pedia-1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "followerKey": "user-staff-1",
+      "targetKey": "user-patient-1",
+      "createdAt": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "followerKey": "user-staff-1",
+      "targetKey": "staff-nurse-1",
+      "createdAt": "2026-11-28T10:05:00.000Z"
+    },
+    {
+      "followerKey": "user-staff-1",
+      "targetKey": "staff-ayur-1",
+      "createdAt": "2026-11-28T10:10:00.000Z"
+    },
+    {
+      "followerKey": "user-staff-pedia-1",
+      "targetKey": "user-staff-1",
+      "createdAt": "2026-11-29T08:30:00.000Z"
+    },
+    {
+      "followerKey": "user-staff-pedia-1",
+      "targetKey": "user-staff-gyne-1",
+      "createdAt": "2026-11-29T08:35:00.000Z"
+    }
+  ],
+  "videoConsults": [
+    {
+      "id": "vc-seed-1",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "staffId": "staff-doc-1",
+      "staffName": "Dr. Meera Nair, MD",
+      "qualificationBadge": "MD Internal Medicine · 11 yrs",
+      "ratePerMinInr": 25,
+      "status": "completed",
+      "startedAt": "2026-11-24T14:10:00.000Z",
+      "endedAt": "2026-11-24T14:16:00.000Z",
+      "durationMinutes": 6,
+      "totalChargeInr": 150,
+      "rating": 5,
+      "reviewComment": "Clear fever dosage adjustment over HD video."
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "SUP-1042",
+      "userId": "user-patient-1",
+      "userName": "Aarav Sharma",
+      "userRole": "patient",
+      "visitId": "visit-1001",
+      "category": "general_care",
+      "subject": "Confirm morning medicine kit contents before doctor arrival",
+      "status": "assigned_to_human",
+      "assignedHumanAgentName": "Anjali Verma",
+      "assignedHumanAgentRole": "Senior Patient Care Coordinator (Human Desk)",
+      "directHelplinePhone": "+91-80-4568-9201",
+      "callbackRequested": false,
+      "messages": [
+        {
+          "id": "sup-msg-1",
+          "senderId": "user-patient-1",
+          "senderName": "Aarav Sharma",
+          "senderRole": "patient",
+          "text": "Hi, can a human coordinator confirm if Dr. Meera is carrying paracetamol and pulse oximeter?",
+          "createdAt": "2026-11-28T07:00:00.000Z"
+        },
+        {
+          "id": "sup-msg-2",
+          "senderId": "human-anjali",
+          "senderName": "Anjali Verma (Human Support)",
+          "senderRole": "support_coordinator",
+          "text": "Hello Aarav — Anjali here from the Bengaluru Human Care Desk (no bots). I verified directly with Dr. Meera Nair: she is carrying the 48-hr starter Rx kit, digital SpO2 probe, and nebulizer. Call +91-80-4568-9201 anytime.",
+          "createdAt": "2026-11-28T07:02:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-28T07:00:00.000Z",
+      "updatedAt": "2026-11-28T07:02:00.000Z"
+    }
+  ],
+  "medications": [
+    {
+      "id": "med-101",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "frequency": "once_daily",
+      "mealTiming": "after_food",
+      "reminderTimes": [
+        "09:00"
+      ],
+      "pushEnabled": true,
+      "prescribedBy": "Dr. Meera Nair, MD",
+      "instructions": "Complete 3-day respiratory recovery course with warm water.",
+      "active": true,
+      "createdAt": "2026-11-27T08:30:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    },
+    {
+      "id": "med-102",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "frequency": "once_daily",
+      "mealTiming": "after_food",
+      "reminderTimes": [
+        "21:00"
+      ],
+      "pushEnabled": true,
+      "prescribedBy": "Dr. Meera Nair, MD",
+      "instructions": "Take at bedtime for nighttime airway relief.",
+      "active": true,
+      "createdAt": "2026-11-27T08:30:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    },
+    {
+      "id": "med-103",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "frequency": "twice_daily",
+      "mealTiming": "before_food",
+      "reminderTimes": [
+        "07:30",
+        "19:30"
+      ],
+      "pushEnabled": true,
+      "prescribedBy": "Vaidya Ananya Iyer, BAMS",
+      "instructions": "Ayurvedic immunity & post-recovery tonic.",
+      "active": true,
+      "createdAt": "2026-11-26T07:00:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    },
+    {
+      "id": "med-104",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "familyMemberId": "fam-parent-1",
+      "familyMemberName": "Kamala Sharma",
+      "familyRelationship": "parent",
+      "medicineName": "Amlodipine 5mg",
+      "dosage": "1 tablet (5mg)",
+      "frequency": "once_daily",
+      "mealTiming": "after_food",
+      "reminderTimes": [
+        "08:30"
+      ],
+      "pushEnabled": true,
+      "prescribedBy": "Dr. Meera Nair, MD",
+      "instructions": "Daily BP maintenance dose for Mother after breakfast.",
+      "active": true,
+      "createdAt": "2026-11-22T09:30:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    }
+  ],
+  "medicationLogs": [
+    {
+      "id": "mlog-201",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2027-01-01T09:08:00.000Z",
+      "note": "Taken after breakfast with warm water.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-202",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2027-01-01T07:36:00.000Z",
+      "note": "Morning pre-breakfast dose completed.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-203",
+      "medicationId": "med-104",
+      "patientId": "user-patient-1",
+      "familyMemberId": "fam-parent-1",
+      "familyMemberName": "Kamala Sharma",
+      "familyRelationship": "parent",
+      "medicineName": "Amlodipine 5mg",
+      "dosage": "1 tablet (5mg)",
+      "scheduledTime": "08:30",
+      "status": "taken",
+      "takenAt": "2027-01-01T08:34:00.000Z",
+      "note": "BP reading 124/78 before dose.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d1-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-31T07:34:00.000Z",
+      "note": "Morning tonic taken before breakfast.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d1-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2026-12-31T09:12:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d1-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-31T19:40:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d1-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-31T21:04:00.000Z",
+      "note": "No drowsiness reported.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d2-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-30T07:42:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d2-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2026-12-30T09:05:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d2-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "skipped",
+      "takenAt": "2026-12-30T19:45:00.000Z",
+      "note": "Missed evening slot during late commute.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d2-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-30T21:11:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d3-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-29T07:31:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d3-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2026-12-29T09:14:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d3-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-29T19:33:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d3-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-29T21:02:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d4-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-28T07:38:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d4-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "skipped",
+      "takenAt": "2026-12-28T09:20:00.000Z",
+      "note": "Delayed breakfast; skipped morning antibiotic.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d4-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-28T19:35:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d4-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-28T21:15:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d5-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-27T07:35:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d5-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2026-12-27T09:03:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d5-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-27T19:29:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d5-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-27T21:07:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d6-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-26T07:45:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d6-b",
+      "medicationId": "med-101",
+      "patientId": "user-patient-1",
+      "medicineName": "Azithromycin 500mg",
+      "dosage": "1 tablet (500mg)",
+      "scheduledTime": "09:00",
+      "status": "taken",
+      "takenAt": "2026-12-26T09:10:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d6-c",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-26T19:40:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d6-d",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "skipped",
+      "takenAt": "2026-12-26T21:25:00.000Z",
+      "note": "Fell asleep early before bedtime reminder.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d7-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-25T07:32:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d7-b",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-25T19:36:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d7-c",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-25T21:05:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d8-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "skipped",
+      "takenAt": "2026-12-24T07:40:00.000Z",
+      "note": "Fasting morning lab blood collection.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d8-b",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-24T19:32:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d8-c",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-24T21:01:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d9-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-23T07:31:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d9-b",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-23T19:34:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d9-c",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-23T21:09:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d10-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-22T07:36:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d10-b",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "skipped",
+      "takenAt": "2026-12-22T19:50:00.000Z",
+      "note": "Away from home without tonic.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d10-c",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-22T21:05:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d11-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-21T07:33:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d11-b",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "19:30",
+      "status": "taken",
+      "takenAt": "2026-12-21T19:35:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d11-c",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-21T21:04:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d12-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-20T07:39:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d12-b",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "skipped",
+      "takenAt": "2026-12-20T21:18:00.000Z",
+      "note": "Mild nausea; skipped bedtime antihistamine.",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d13-a",
+      "medicationId": "med-103",
+      "patientId": "user-patient-1",
+      "medicineName": "Ashwagandha + Guduchi Rasayana",
+      "dosage": "2 tsp in warm water",
+      "scheduledTime": "07:30",
+      "status": "taken",
+      "takenAt": "2026-12-19T07:30:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    },
+    {
+      "id": "mlog-hist-d13-b",
+      "medicationId": "med-102",
+      "patientId": "user-patient-1",
+      "medicineName": "Montelukast + Levocetirizine",
+      "dosage": "1 tablet (10mg / 5mg)",
+      "scheduledTime": "21:00",
+      "status": "taken",
+      "takenAt": "2026-12-19T21:06:00.000Z",
+      "loggedByName": "Aarav Sharma"
+    }
+  ],
+  "wellnessGoals": [
+    {
+      "id": "wgoal-101",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "title": "Walk 5k steps daily",
+      "category": "movement",
+      "unitLabel": "days",
+      "targetValue": 7,
+      "currentValue": 5,
+      "weekLabel": "This Week (Mon–Sun)",
+      "status": "on_track",
+      "progressLogs": [
+        {
+          "id": "wlog-101",
+          "delta": 1,
+          "newValue": 5,
+          "statusAfter": "on_track",
+          "note": "Completed 5,420 morning park steps.",
+          "loggedAt": "2027-01-01T15:20:21.972Z",
+          "loggedByName": "Aarav Sharma"
+        }
+      ],
+      "createdAt": "2026-11-30T07:00:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    },
+    {
+      "id": "wgoal-102",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "title": "Drink 2.5L water daily",
+      "category": "hydration",
+      "unitLabel": "days",
+      "targetValue": 7,
+      "currentValue": 7,
+      "weekLabel": "This Week (Mon–Sun)",
+      "status": "completed",
+      "progressLogs": [
+        {
+          "id": "wlog-102",
+          "delta": 1,
+          "newValue": 7,
+          "statusAfter": "completed",
+          "note": "Hit 7/7 weekly hydration target.",
+          "loggedAt": "2027-01-01T15:20:21.972Z",
+          "loggedByName": "Aarav Sharma"
+        }
+      ],
+      "createdAt": "2026-11-30T07:05:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    },
+    {
+      "id": "wgoal-103",
+      "patientId": "user-patient-1",
+      "patientName": "Aarav Sharma",
+      "familyMemberId": "fam-parent-1",
+      "familyMemberName": "Kamala Sharma",
+      "familyRelationship": "parent",
+      "title": "Evening joint mobility walk (15 min)",
+      "category": "movement",
+      "unitLabel": "sessions",
+      "targetValue": 7,
+      "currentValue": 3,
+      "weekLabel": "This Week (Mon–Sun)",
+      "status": "at_risk",
+      "progressLogs": [
+        {
+          "id": "wlog-103",
+          "delta": 1,
+          "newValue": 3,
+          "statusAfter": "at_risk",
+          "note": "Completed afternoon balcony walk with physio support.",
+          "loggedAt": "2027-01-01T15:20:21.972Z",
+          "loggedByName": "Aarav Sharma"
+        }
+      ],
+      "createdAt": "2026-11-30T08:00:00.000Z",
+      "updatedAt": "2027-01-01T15:20:21.972Z"
+    }
+  ],
+  "pushSubscriptions": [],
+  "fcmTokens": [],
+  "biometricCredentials": [],
+  "deletionRequests": [],
+  "familySponsorships": [
+    {
+      "id": "spon-kamala-101",
+      "sponsorUserId": "user-patient-1",
+      "sponsorName": "Aarav Sharma",
+      "sponsorCity": "Mumbai",
+      "parentName": "Kamala Sharma",
+      "parentCity": "Bengaluru",
+      "familyMemberId": "fam-parent-1",
+      "packageType": "weekly_physio_checkup",
+      "packageTitle": "Weekly Physio Checkup Pack",
+      "serviceId": "physiotherapy",
+      "amountInr": 1499,
+      "paymentId": "pay_spon_seed_101",
+      "paymentMethod": "UPI (Care From Afar)",
+      "status": "active",
+      "region": "south",
+      "blessingTitle": "Dawn Lamp Blessing & Inner Stillness",
+      "blessingNote": "Amma, sending morning blessings from Mumbai—may Dr. Siddharth’s gentle knee exercises bring steady comfort to every step.",
+      "shareToken": "share-kamala-physio-101",
+      "assignedStaffId": "staff-physio-1",
+      "assignedStaffName": "Dr. Siddharth Rao, MPT",
+      "assignedStaffRole": "Orthopedic Physiotherapist",
+      "linkedVisitId": "visit-pkg-1005",
+      "sessionsTotal": 3,
+      "sessionsCompleted": 1,
+      "createdAt": "2026-12-31T03:20:21.972Z",
+      "expiresAt": "2027-01-07T15:20:21.972Z"
+    }
+  ],
+  "serviceOverrides": {},
+  "videoAssets": [],
+  "referralRewards": [],
+  "doctorQna": [
+    {
+      "id": "qna-101",
+      "authorUserId": "user-patient-1",
+      "authorDisplayName": "Sunita V.",
+      "category": "general_fever",
+      "title": "Fever for 3 days in monsoon — when should I order a dengue test at home?",
+      "question": "My husband has 101°F fever with body ache since Tuesday in Gurgaon Sector 56. Should we wait another day or book a home blood panel now?",
+      "cityTag": "Gurgaon NCR",
+      "helpfulUserIds": [
+        "user-patient-2"
+      ],
+      "answers": [
+        {
+          "id": "qna-ans-101",
+          "staffId": "staff-doc-1",
+          "authorUserId": "user-staff-1",
+          "authorName": "Dr. Meera Nair, MD",
+          "authorTitle": "Senior Allopathic Physician",
+          "isVerifiedClinician": true,
+          "body": "On Day 3 of persistent fever with body ache, a home CBC + Dengue NS1 test is sensible. Stay well hydrated with ORS, use paracetamol as advised, and avoid aspirin or ibuprofen until platelets are checked. Seek urgent emergency care if you notice persistent vomiting, bleeding gums, severe abdominal pain, or dizziness.",
+          "recommendedServiceId": "lab-test",
+          "createdAt": "2026-11-26T09:15:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-26T07:40:00.000Z",
+      "updatedAt": "2026-11-26T09:15:00.000Z"
+    },
+    {
+      "id": "qna-102",
+      "authorUserId": "user-patient-2",
+      "authorDisplayName": "Rajesh K.",
+      "category": "senior_care",
+      "title": "Best time to check blood pressure for a 72-year-old parent?",
+      "question": "My father takes BP tablets every morning. His readings swing between 128/78 and 152/90 depending on when we check. How should we log it accurately for the doctor?",
+      "cityTag": "South Delhi",
+      "helpfulUserIds": [
+        "user-patient-1"
+      ],
+      "answers": [
+        {
+          "id": "qna-ans-102",
+          "staffId": "staff-doc-2",
+          "authorUserId": "user-staff-2",
+          "authorName": "Dr. Vikramaditya Sen, MBBS",
+          "authorTitle": "Allopathic General Physician",
+          "isVerifiedClinician": true,
+          "body": "Check twice daily: once in the morning before medicines/tea and once in the evening before dinner. Sit quietly for 5 minutes with feet flat and the cuff at heart level. Take two readings 1 minute apart and enter them into the Health Vault or your pre-visit vitals card so the visiting clinician sees a true trend.",
+          "recommendedServiceId": "doctor-visit",
+          "createdAt": "2026-11-27T06:20:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-27T04:50:00.000Z",
+      "updatedAt": "2026-11-27T06:20:00.000Z"
+    },
+    {
+      "id": "qna-103",
+      "authorUserId": "user-patient-1",
+      "authorDisplayName": "Neha M.",
+      "category": "child_care",
+      "title": "How to manage a toddler fever at night safely?",
+      "question": "Our 3-year-old woke up warm at 100.8°F and is slightly fussy but drinking water. Do we rush to a hospital at midnight?",
+      "cityTag": "DLF Phase 4",
+      "helpfulUserIds": [],
+      "answers": [
+        {
+          "id": "qna-ans-103",
+          "staffId": "staff-pedia-1",
+          "authorUserId": "user-staff-3",
+          "authorName": "Dr. Rohini Deshmukh, MD",
+          "authorTitle": "Senior Pediatrician (Child Specialist)",
+          "isVerifiedClinician": true,
+          "body": "If your child is alert, drinking fluids, and passing urine normally, a 100.8°F fever can usually be monitored overnight with light clothing, oral fluids, and weight-based paracetamol if prescribed. Go to emergency right away for breathing difficulty, stiff neck, rash, inconsolable crying, or fever in an infant under 3 months.",
+          "recommendedServiceId": "doctor-visit",
+          "createdAt": "2026-11-28T05:10:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-28T03:05:00.000Z",
+      "updatedAt": "2026-11-28T05:10:00.000Z"
+    },
+    {
+      "id": "qna-104",
+      "authorUserId": "user-patient-2",
+      "authorDisplayName": "Amit S.",
+      "category": "physio_recovery",
+      "title": "When should home physiotherapy start after knee replacement surgery?",
+      "question": "My mother is returning home 4 days after total knee replacement. Is gentle home physiotherapy safe in the first week?",
+      "cityTag": "Noida / Delhi NCR",
+      "helpfulUserIds": [
+        "user-patient-1"
+      ],
+      "answers": [
+        {
+          "id": "qna-ans-104",
+          "staffId": "staff-physio-1",
+          "authorUserId": "user-staff-4",
+          "authorName": "Dr. Siddharth Rao, MPT",
+          "authorTitle": "Orthopedic, Neuro & Speech Rehab Physiotherapist",
+          "isVerifiedClinician": true,
+          "body": "Yes—early guided mobility is key to preventing stiffness and clots, provided your orthopedic surgeon has cleared home rehab. A physiotherapist starts with ankle pumps, gentle bending, walker training, and cold-pack guidance right at home so your mother avoids painful car commutes.",
+          "recommendedServiceId": "physiotherapy",
+          "createdAt": "2026-11-29T08:45:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-29T06:30:00.000Z",
+      "updatedAt": "2026-11-29T08:45:00.000Z"
+    },
+    {
+      "id": "qna-105",
+      "authorUserId": "user-patient-1",
+      "authorDisplayName": "Kiran B.",
+      "category": "emergency_triage",
+      "title": "Mild chest tightness after acidity vs heart emergency — how to decide?",
+      "question": "Sometimes elders feel chest heaviness after dinner. When should we book a home doctor visit versus calling an ambulance immediately?",
+      "cityTag": "Gurugram",
+      "helpfulUserIds": [
+        "user-patient-2"
+      ],
+      "answers": [
+        {
+          "id": "qna-ans-105",
+          "staffId": "staff-amb-1",
+          "authorUserId": "user-staff-5",
+          "authorName": "Vikram Rathore · Rapid ALS Ambulance",
+          "authorTitle": "24×7 Ambulance Operator & Certified EMT",
+          "isVerifiedClinician": true,
+          "body": "Never wait out new chest pressure, sweating, nausea, shortness of breath, or pain radiating to the arm, jaw, or back—call 108 or book an ALS ambulance immediately so ECG and oxygen support begin en route. Use home doctor visits only for stable, non-urgent follow-ups.",
+          "recommendedServiceId": "ambulance-service",
+          "createdAt": "2026-11-30T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-30T08:20:00.000Z",
+      "updatedAt": "2026-11-30T10:00:00.000Z"
+    }
+  ]
+}
