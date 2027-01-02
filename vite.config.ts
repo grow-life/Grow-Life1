@@ -114,12 +114,13 @@ export default defineConfig(() => {
       },
     ],
     resolve: {
+      dedupe: ['react', 'react-dom', 'react-is'],
       alias: {
         '@': path.resolve(import.meta.dirname, '.'),
       },
     },
     build: {
-      rollupOptions: {
+      rolldownOptions: {
         output: {
           codeSplitting: {
             includeDependenciesRecursively: false,
