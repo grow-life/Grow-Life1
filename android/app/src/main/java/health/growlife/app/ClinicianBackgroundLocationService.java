@@ -530,7 +530,7 @@ public class ClinicianBackgroundLocationService extends Service implements Locat
         if (manager != null) {
             try {
                 manager.notify(NOTIFICATION_ID, buildNotification(contentText));
-            } catch (SecurityException | RuntimeException ignored) {
+            } catch (RuntimeException ignored) {
                 // Ignore if POST_NOTIFICATIONS is revoked on Android 13+
             }
         }
